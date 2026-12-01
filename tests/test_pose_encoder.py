@@ -150,5 +150,23 @@ class TestCycleStep(unittest.TestCase):
             self.assertEqual((res["ativado"], activate.called), (expected, expected))
 
 
+class TestCollectWindowsSkipsTrainingCache(unittest.TestCase):
+    def test_training_mode_cache_is_ignored(self):
+        """A pasta de cache também guarda o Modo Treinamento ("tracks", sem aka/shiro): não pode quebrar o pré-treino."""
+        import gzip
+        import pickle
+        from src.utils import feature_cache
+        from src.engine import weak_labels as wl
+        with tempfile.TemporaryDirectory() as tmp:
+            with gzip.open(os.path.join(tmp, "luta.pkl.gz"), "wb") as f:
+                pickle.dump({"video_name": "luta.mp4", "aka_history": _history(80), "shiro_history": _history(80, kind=1)}, f)
+            with gzip.open(os.path.join(tmp, "treino.pkl.gz"), "wb") as f:
+                pickle.dump({"video_name": "Treino.mp4", "tracks": {}, "summary": {}, "fps": 30, "total_frames": 80}, f)
+            with mock.patch.object(feature_cache, "get_feature_cache_dir", return_value=tmp),                     mock.patch.object(wl, "load_match_labels", return_value={"videos": {}}):
+                X, groups = pe.collect_windows()
+        self.assertGreater(len(X), 0)
+        self.assertEqual(set(groups), {"luta.mp4"})
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "tipo": "regressao_logistica_multinomial_l2",
+  "trained_at": "2026-12-01T09:22:26",
+  "features": [
+    "praticantes_ativos",
+    "praticante_solo",
+    "pulso_vel_media",
+    "pulso_vel_p90",
+    "tornozelo_vel_media",
+    "quadril_vel_media",
+    "razao_pulso_tornozelo",
+    "bracos_acima_cabeca",
+    "parado",
+    "golpes_por_minuto",
+    "ritmo_irregular",
+    "distancia_parceiro",
+    "tempo_com_parceiro"
+  ],
+  "encoder": null,
+  "params": {
+    "classes": [
+      "kihon",
+      "luta"
+    ],
+    "mean": [
+      1.5461151481274455,
+      0.1363890441587479,
+      2.952633744952151,
+      6.918444362165691,
+      2.6063275329762545,
+      2.5933747929754727,
+      1.0346956574997008,
+      0.017151914120563227,
+      0.2740457537923585,
+      32.975988123965564,
+      0.5151894094909688,
+      2.0434212796499454,
+      0.3477496116387184
+    ],
+    "std": [
+      0.7519103675485383,
+      0.3432012132732202,
+      3.280228843604261,
+      10.678304521564908,
+      3.1685573438741743,
+      3.2114348756472255,
+      0.5358956185608431,
+      0.043202451672218145,
+      0.21105572653214924,
+      21.399490646612293,
+      0.3365751351892356,
+      1.7827413622826422,
+      0.35557023091797885
+    ],
+    "W": [
+      [
+        0.42115651075356614,
+        -0.42115651075356775
+      ],
+      [
+        -0.02131149442653122,
+        0.021311494426530887
+      ],
+      [
+        -0.2887930126679188,
+        0.28879301266791896
+      ],
+      [
+        0.042585553127963756,
+        -0.04258555312796433
+      ],
+      [
+        -0.30606413031255686,
+        0.306064130312557
+      ],
+      [
+        -0.21268475717881621,
+        0.21268475717881644
+      ],
+      [
+        -0.9924405193422503,
+        0.992440519342248
+      ],
+      [
+        0.09411863488002323,
+        -0.09411863488002344
+      ],
+      [
+        0.30157791406483425,
+        -0.3015779140648354
+      ],
+      [
+        -0.40135805867415686,
+        0.40135805867415536
+      ],
+      [
+        -0.11905496621926148,
+        0.11905496621926176
+      ],
+      [
+        0.36753647566958675,
+        -0.3675364756695872
+      ],
+      [
+        -0.2500876012962125,
+        0.250087601296212
+      ]
+    ],
+    "b": [
+      -1.0749212149060667,
+      1.0749212149060676
+    ]
+  },
+  "dados": {
+    "trechos": 1789,
+    "por_classe": {
+      "kihon": 194,
+      "luta": 1595
+    },
+    "videos": [
+      "internet_02h8igC7sPo.mp4",
+      "internet_2mUArQWvHt0.mp4",
+      "internet_3mUlr8grsic.mp4",
+      "internet_7VEsMGimqBA.mp4",
+      "internet_8NKJpDinRok.mp4",
+      "internet_9_CpN07qgpk.mp4",
+      "internet_DwSIcUdSREo.mp4",
+      "internet_EJA5i76mG0s.mp4",
+      "internet_IAGbFZo_X2g.mp4",
+      "internet_KpjWDUp-5yc.mp4",
+      "internet_PQEUJf2l6sc.mp4",
+      "internet_Xr7ADDcnkOk.mp4",
+      "internet_ZUcw6ugd4wU.mp4",
+      "internet_kvvU8l9r0Rs.mp4",
+      "internet_m1DmeDCq1pk.mp4",
+      "internet_nA3nv5GpkcU.mp4",
+      "internet_nNT_VAEgZ2k.mp4",
+      "internet_ptKlU1qV5jU.mp4",
+      "internet_t9g--2djqL4.mp4",
+      "internet_wIj7dnD_eyU.mp4",
+      "internet_xWwnza7khAE.mp4"
+    ]
+  },
+  "validacao_por_video": {
+    "acuracia": 0.7712,
+    "chute_mais_comum": 0.8916
+  },
+  "limiar_confianca": {
+    "valor": 0.8553,
+    "acerto": 0.9131,
+    "trechos": 1024,
+    "cobertura": 0.642,
+    "alvo": 0.9
+  },
+  "variantes_validadas": {
+    "sem_encoder": 0.7712
+  }
+}

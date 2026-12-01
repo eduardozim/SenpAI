@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-18T21:49:56Z",
+  "updated_at": "2026-12-01T13:08:09Z",
   "profiles": {
     "KENSHI_SHIRO": {
       "kenshi_id": "KENSHI_SHIRO",
       "display_name": "Kendoca Shiro (Esquerda)",
       "created_at": "2026-11-18T20:46:36Z",
-      "last_updated_at": "2026-11-18T21:49:56Z",
-      "sessions_count": 3,
-      "strikes_count": 0,
+      "last_updated_at": "2026-12-01T13:08:09Z",
+      "sessions_count": 127,
+      "strikes_count": 29,
       "metrics": {
         "posture_resting_angle_deg": {
           "count": 0,
@@ -17,22 +17,22 @@
           "m2": 0.0
         },
         "fumikomi_window_ms": {
-          "count": 0,
-          "mean": 0.0,
-          "std_dev": 1.0,
-          "m2": 0.0
+          "count": 29,
+          "mean": -6.8897,
+          "std_dev": 55.8489,
+          "m2": 87334.6469
         },
         "cadence_cpm": {
-          "count": 3,
-          "mean": 9.2,
-          "std_dev": 4.0112,
-          "m2": 32.18
+          "count": 127,
+          "mean": 7.4907,
+          "std_dev": 2.8129,
+          "m2": 996.9649
         },
         "spine_tilt_strike_deg": {
-          "count": 3,
-          "mean": 97.4,
-          "std_dev": 0.2,
-          "m2": 0.08
+          "count": 127,
+          "mean": 97.0599,
+          "std_dev": 0.6176,
+          "m2": 48.0653
         },
         "zanshin_duration_s": {
           "count": 0,
@@ -72,9 +72,9 @@
       "kenshi_id": "KENSHI_AKA",
       "display_name": "Kendoca Aka (Direita)",
       "created_at": "2026-11-18T20:46:36Z",
-      "last_updated_at": "2026-11-18T21:49:56Z",
-      "sessions_count": 3,
-      "strikes_count": 0,
+      "last_updated_at": "2026-12-01T13:08:09Z",
+      "sessions_count": 127,
+      "strikes_count": 40,
       "metrics": {
         "posture_resting_angle_deg": {
           "count": 0,
@@ -83,22 +83,22 @@
           "m2": 0.0
         },
         "fumikomi_window_ms": {
-          "count": 0,
-          "mean": 0.0,
-          "std_dev": 1.0,
-          "m2": 0.0
+          "count": 40,
+          "mean": 12.4875,
+          "std_dev": 84.2051,
+          "m2": 276529.4438
         },
         "cadence_cpm": {
-          "count": 3,
-          "mean": 19.0667,
-          "std_dev": 0.5132,
-          "m2": 0.5267
+          "count": 127,
+          "mean": 16.8915,
+          "std_dev": 6.2574,
+          "m2": 4933.5422
         },
         "spine_tilt_strike_deg": {
-          "count": 3,
-          "mean": 97.3667,
-          "std_dev": 0.4041,
-          "m2": 0.3267
+          "count": 127,
+          "mean": 97.0211,
+          "std_dev": 0.6435,
+          "m2": 52.1719
         },
         "zanshin_duration_s": {
           "count": 0,

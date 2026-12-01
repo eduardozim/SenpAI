@@ -298,14 +298,17 @@ class UncertaintySampler:
         """Garante que o item possua um clipe de demonstração gerado/recortado em disco."""
         try:
             from src.utils.strike_clip_manager import get_or_create_strike_clip
+            before = (item.get("clip_path"), item.get("clip_versao"))
             clip_path = get_or_create_strike_clip(item)
-            if clip_path and item.get("clip_path") != clip_path:
+            # Grava o caminho e a versão do corte (a versão evita refazer o corte a cada abertura da tela)
+            if clip_path and before != (clip_path, item.get("clip_versao")):
                 item["clip_path"] = clip_path
-                # Atualizar na persistência
                 queue = self.get_queue()
                 for it in queue:
                     if it.get("id") == item.get("id"):
                         it["clip_path"] = clip_path
+                        if item.get("clip_versao"):
+                            it["clip_versao"] = item["clip_versao"]
                         break
                 with open(self.queue_file, "w", encoding="utf-8") as f:
                     json.dump(queue, f, ensure_ascii=False, indent=2)

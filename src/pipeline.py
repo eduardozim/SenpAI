@@ -719,14 +719,20 @@ class SenpAIPipeline:
             conf_val = float(evaluation.get("total_score", 0.0)) / 100.0 if float(evaluation.get("total_score", 0.0)) > 1.0 else float(evaluation.get("total_score", 0.0))
             if doubts_on and 0.45 <= conf_val <= 0.65 and video_path and os.path.isfile(video_path):
                 try:
-                    from src.utils.strike_clip_manager import extract_strike_subclip, get_clips_dir
+                    from src.utils.strike_clip_manager import (
+                        extract_strike_subclip, get_clips_dir, impact_point_from_pose, CLIP_VERSION,
+                    )
                     from src.engine.active_learning import UncertaintySampler
 
                     target_time = float(ev_dict.get("impact_frame", 0)) / float(fps) if fps > 0 else 0.0
                     clip_id = f"unc_strike_{int(time.time() * 1000)}_{len(analyzed_events)}"
                     os.makedirs(get_clips_dir(), exist_ok=True)
                     clip_out = os.path.join(get_clips_dir(), f"{clip_id}_corte.mp4")
-                    real_clip = extract_strike_subclip(video_path, clip_out, target_time_sec=target_time)
+                    strike_name = ev_dict.get("type") or ev_dict.get("strike_type", "Men")
+                    # Ponto atingido no oponente (pose dele no quadro do impacto), desenhado no corte
+                    impact_pt = impact_point_from_pose(strike_name, opponent_lm)
+                    real_clip = extract_strike_subclip(video_path, clip_out, target_time_sec=target_time,
+                                                       strike_type=str(strike_name), impact_point=impact_pt)
 
                     sampler = UncertaintySampler()
                     strike_pkg = {
@@ -739,7 +745,9 @@ class SenpAIPipeline:
                         "total_score": evaluation.get("total_score", conf_val * 100.0),
                         "timestamp_seconds": target_time,
                         "timestamp": ev_dict.get("timestamp", f"{target_time:.1f}s"),
-                        "impact_frame": ev_dict.get("impact_frame", 0)
+                        "impact_frame": ev_dict.get("impact_frame", 0),
+                        "impact_point": impact_pt,
+                        "clip_versao": CLIP_VERSION,
                     }
                     sampler.evaluate_and_enqueue(
                         strike_data=strike_pkg,
@@ -755,7 +763,8 @@ class SenpAIPipeline:
         if doubts_on and video_path and os.path.isfile(video_path):
             try:
                 self._enqueue_extra_doubts(video_path, fps, filter_doubts, technique_doubts, analyzed_events,
-                                           getattr(active_filter, "threshold", None))
+                                           getattr(active_filter, "threshold", None),
+                                           histories={"AKA": aka_history, "SHIRO": shiro_history})
             except Exception as e:
                 log_event("WARNING", f"Falha ao enfileirar dúvidas para curadoria: {e}", "pipeline")
 
@@ -963,10 +972,21 @@ class SenpAIPipeline:
         }
 
     def _enqueue_extra_doubts(self, video_path: str, fps: float, filter_doubts, technique_doubts,
-                              analyzed_events: List[Dict[str, Any]], filter_threshold: Optional[float]) -> int:
-        """Enfileira na curadoria as dúvidas do filtro, da técnica e de regra, das mais informativas primeiro."""
+                              analyzed_events: List[Dict[str, Any]], filter_threshold: Optional[float],
+                              histories: Optional[Dict[str, List[Optional[Dict[str, Any]]]]] = None) -> int:
+        """
+        Enfileira na curadoria as dúvidas do filtro, da técnica e de regra, das mais informativas primeiro.
+        `histories` (poses de AKA e SHIRO) permite marcar no corte o ponto atingido no oponente.
+        """
         from src.engine.active_learning import UncertaintySampler
-        from src.utils.strike_clip_manager import extract_strike_subclip, DEFAULT_CLIPS_DIR
+        from src.utils.strike_clip_manager import (
+            extract_strike_subclip, DEFAULT_CLIPS_DIR, impact_point_from_pose, CLIP_VERSION,
+        )
+        histories = histories or {}
+
+        def _defender_pose(kenshi: str, frame: int):
+            hist = histories.get("SHIRO" if kenshi == "AKA" else "AKA") or []
+            return hist[frame] if 0 <= int(frame) < len(hist) else None
 
         def _kenshi(attacker_id):
             return "AKA" if attacker_id == "KENSHI_AKA" else "SHIRO"
@@ -1013,14 +1033,17 @@ class SenpAIPipeline:
         for doubt_type, frame, strike_type, kenshi, unc, impact, reason, options, model_conf, extra in jobs[:MAX_EXTRA_DOUBTS_PER_VIDEO]:
             t = float(frame) / max(1.0, float(fps))
             clip = None
+            impact_pt = impact_point_from_pose(strike_type, _defender_pose(kenshi, frame))
             try:
                 clip_out = os.path.join(DEFAULT_CLIPS_DIR, f"unc_{doubt_type}_{int(time.time() * 1000)}_{frame}_corte.mp4")
-                clip = extract_strike_subclip(video_path, clip_out, target_time_sec=t)
+                clip = extract_strike_subclip(video_path, clip_out, target_time_sec=t, strike_type=str(strike_type),
+                                              impact_point=impact_pt)
             except Exception:
                 pass
             entry = sampler.enqueue_doubt(
                 doubt_type=doubt_type, video_source=video_path, uncertainty=unc, impact=impact, reason=reason,
-                strike_data={"strike_type": strike_type, "timestamp_seconds": t, "impact_frame": frame, "fps": fps, "kenshi": kenshi, **extra},
+                strike_data={"strike_type": strike_type, "timestamp_seconds": t, "impact_frame": frame, "fps": fps, "kenshi": kenshi,
+                             "impact_point": impact_pt, "clip_versao": CLIP_VERSION, **extra},
                 profile_name=profile, clip_path=clip, options=options, kenshi=kenshi, confidence=model_conf,
             )
             added += int(entry is not None)

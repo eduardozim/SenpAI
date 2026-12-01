@@ -173,7 +173,17 @@ def render_curation_queue_panel(auto_trainer, feedback_mgr, title: str = "#### �
                     st.markdown('<div class="video-preview-marker"></div>', unsafe_allow_html=True)
                     if clip_path and os.path.isfile(clip_path):
                         st.video(clip_path, format="video/mp4")
-                        st.caption(f"🎥 **Corte Real do Golpe ({strike_t}) aos {formatted_time}** de `{clean_src_name}`")
+                        _off = f" — o golpe ocorre em **~{min(t_sec, 2.0):.1f}s do corte** (borda vermelha \"IMPACTO\")" if t_sec > 0 else ""
+                        st.caption(f"🎥 **Corte Real do Golpe ({strike_t}) aos {formatted_time}** de `{clean_src_name}`{_off}")
+                        if resolved_src_path and os.path.isfile(resolved_src_path):
+                            if st.button("🎯 Refazer corte com marcação do golpe", key=f"remark_clip_{unc_item.get('id', idx)}",
+                                         help="Para cortes antigos sem a marcação: extrai de novo da luta original destacando o impacto."):
+                                from src.utils.strike_clip_manager import extract_strike_subclip as _regen
+                                _new = _regen(resolved_src_path, clip_path, target_time_sec=t_sec, strike_type=strike_t)
+                                if _new:
+                                    st.rerun()
+                                else:
+                                    st.warning("Não foi possível refazer o corte.")
                     else:
                         st.warning(
                             f"⚠️ **Corte de vídeo indisponível:** O arquivo da luta original **`{clean_src_name}`** "
