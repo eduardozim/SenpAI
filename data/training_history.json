@@ -45545,5 +45545,4298 @@
         "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
       ]
     }
+  },
+  {
+    "id": "train_curation_20261201T175509_1093",
+    "timestamp": "2026-12-01T17:55:09",
+    "reviewer_dan": 3,
+    "reviewer_dan_name": "3º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156096609_12",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 39,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "upload_1795542140_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4"
+        ],
+        "amostras": 27,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175524_1094",
+    "timestamp": "2026-12-01T17:55:24",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156600299_18",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 40,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175547_1095",
+    "timestamp": "2026-12-01T17:55:47",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156950975_22",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1024,
+      "tps_analyzed": 29,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9841,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175627_1096",
+    "timestamp": "2026-12-01T17:56:27",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157031345_26",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1025,
+      "tps_analyzed": 29,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9842,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175658_1097",
+    "timestamp": "2026-12-01T17:56:58",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157206270_37",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1026,
+      "tps_analyzed": 29,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9842,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175743_1098",
+    "timestamp": "2026-12-01T17:57:43",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157226580_39",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1027,
+      "tps_analyzed": 29,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9842,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175906_1099",
+    "timestamp": "2026-12-01T17:59:06",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157525797_60",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "IPPON",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1027,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9826,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T175943_1100",
+    "timestamp": "2026-12-01T17:59:43",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157710029_72",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1028,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9826,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180118_1101",
+    "timestamp": "2026-12-01T18:01:18",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156069455_2",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 41,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180132_1102",
+    "timestamp": "2026-12-01T18:01:32",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156077555_5",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 42,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180158_1103",
+    "timestamp": "2026-12-01T18:01:58",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156968462_23",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1029,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9826,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180241_1104",
+    "timestamp": "2026-12-01T18:02:41",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157049008_28",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1030,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9827,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180314_1105",
+    "timestamp": "2026-12-01T18:03:14",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157216476_38",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1031,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9827,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180344_1106",
+    "timestamp": "2026-12-01T18:03:44",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157365693_48",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1032,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9827,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180416_1107",
+    "timestamp": "2026-12-01T18:04:16",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157430932_53",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1033,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9828,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261201T180453_1108",
+    "timestamp": "2026-12-01T18:04:53",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157515778_59",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1034,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9828,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T121901_1109",
+    "timestamp": "2026-12-02T12:19:01",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157561674_62",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1035,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9828,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T121936_1110",
+    "timestamp": "2026-12-02T12:19:36",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157572074_63",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1036,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9828,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122010_1111",
+    "timestamp": "2026-12-02T12:20:10",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156081657_6",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 43,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122037_1112",
+    "timestamp": "2026-12-02T12:20:37",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156086109_7",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 44,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122048_1113",
+    "timestamp": "2026-12-02T12:20:48",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156090770_9",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 45,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122129_1114",
+    "timestamp": "2026-12-02T12:21:29",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157374891_49",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1037,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9829,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122152_1115",
+    "timestamp": "2026-12-02T12:21:52",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156067284_1",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 46,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122226_1116",
+    "timestamp": "2026-12-02T12:22:26",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157384857_50",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1038,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9829,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122357_1117",
+    "timestamp": "2026-12-02T12:23:57",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157022526_25",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1039,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9829,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122434_1118",
+    "timestamp": "2026-12-02T12:24:34",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157157088_35",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1040,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.983,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122509_1119",
+    "timestamp": "2026-12-02T12:25:09",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157440426_54",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1041,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.983,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122554_1120",
+    "timestamp": "2026-12-02T12:25:54",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157600707_65",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1042,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.983,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122639_1121",
+    "timestamp": "2026-12-02T12:26:39",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157620096_66",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1043,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.983,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122717_1122",
+    "timestamp": "2026-12-02T12:27:17",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157699201_71",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1044,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9831,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122748_1123",
+    "timestamp": "2026-12-02T12:27:48",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156063279_0",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 47,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122812_1124",
+    "timestamp": "2026-12-02T12:28:12",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156073538_3",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 48,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122823_1125",
+    "timestamp": "2026-12-02T12:28:23",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156075687_4",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 49,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122836_1126",
+    "timestamp": "2026-12-02T12:28:36",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156088534_8",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 50,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122849_1127",
+    "timestamp": "2026-12-02T12:28:49",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156092616_10",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 51,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T122913_1128",
+    "timestamp": "2026-12-02T12:29:13",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "upload_1796156039_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156094431_11",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 52,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 1,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T144621_1129",
+    "timestamp": "2026-12-02T14:46:21",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156527846_13",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 53,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 2,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T144642_1130",
+    "timestamp": "2026-12-02T14:46:42",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156551905_14",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 54,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 3,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T144702_1131",
+    "timestamp": "2026-12-02T14:47:02",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156559692_15",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 55,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 4,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T153830_1132",
+    "timestamp": "2026-12-02T15:38:30",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156568537_16",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 56,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 5,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T153842_1133",
+    "timestamp": "2026-12-02T15:38:42",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156617466_19",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 57,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 6,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T153907_1134",
+    "timestamp": "2026-12-02T15:39:07",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156625761_20",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 58,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 7,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T153931_1135",
+    "timestamp": "2026-12-02T15:39:31",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156634759_21",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 59,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 8,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154004_1136",
+    "timestamp": "2026-12-02T15:40:04",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157013410_24",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1045,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9831,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154029_1137",
+    "timestamp": "2026-12-02T15:40:29",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796156576755_17",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 60,
+      "tps_analyzed": 0,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 9,
+        "perda_atual": 0.0,
+        "perda_nova": 0.0,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154054_1138",
+    "timestamp": "2026-12-02T15:40:54",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157506268_58",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1046,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9831,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154126_1139",
+    "timestamp": "2026-12-02T15:41:26",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157477265_56",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1047,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9832,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154200_1140",
+    "timestamp": "2026-12-02T15:42:00",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157167669_36",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1048,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9832,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154235_1141",
+    "timestamp": "2026-12-02T15:42:35",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157040372_27",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1049,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9832,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154308_1142",
+    "timestamp": "2026-12-02T15:43:08",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157078146_29",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1050,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9832,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154345_1143",
+    "timestamp": "2026-12-02T15:43:45",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157088595_30",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1051,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9833,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154419_1144",
+    "timestamp": "2026-12-02T15:44:19",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157117232_31",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1052,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9833,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154453_1145",
+    "timestamp": "2026-12-02T15:44:53",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157127735_32",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1053,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9833,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154539_1146",
+    "timestamp": "2026-12-02T15:45:39",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157138025_33",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1054,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9833,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 101,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "101 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154633_1147",
+    "timestamp": "2026-12-02T15:46:33",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157147555_34",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1055,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9833,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 102,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "102 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154705_1148",
+    "timestamp": "2026-12-02T15:47:05",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157236648_40",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1056,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9834,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 102,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "102 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154746_1149",
+    "timestamp": "2026-12-02T15:47:46",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157274868_41",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1057,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9834,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 102,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "102 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154831_1150",
+    "timestamp": "2026-12-02T15:48:31",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157284097_42",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1058,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9834,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154906_1151",
+    "timestamp": "2026-12-02T15:49:06",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157292681_43",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1059,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9834,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T154939_1152",
+    "timestamp": "2026-12-02T15:49:39",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157302177_44",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1060,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9835,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T155034_1153",
+    "timestamp": "2026-12-02T15:50:34",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157311761_45",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1061,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9835,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T155118_1154",
+    "timestamp": "2026-12-02T15:51:18",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157337714_46",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1062,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9835,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T155211_1155",
+    "timestamp": "2026-12-02T15:52:11",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157347067_47",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1063,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9835,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T155243_1156",
+    "timestamp": "2026-12-02T15:52:43",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157411696_51",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1064,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9836,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T161839_1157",
+    "timestamp": "2026-12-02T16:18:39",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157421631_52",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1065,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9836,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 103,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "103 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163415_1158",
+    "timestamp": "2026-12-02T16:34:15",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157449472_55",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1066,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9836,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163606_1159",
+    "timestamp": "2026-12-02T16:36:06",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157486891_57",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1067,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9836,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163649_1160",
+    "timestamp": "2026-12-02T16:36:49",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157535593_61",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1068,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9836,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163733_1161",
+    "timestamp": "2026-12-02T16:37:33",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157590822_64",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1069,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9837,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163815_1162",
+    "timestamp": "2026-12-02T16:38:15",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157629558_67",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1070,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9837,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163852_1163",
+    "timestamp": "2026-12-02T16:38:52",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157638340_68",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1071,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9837,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T163925_1164",
+    "timestamp": "2026-12-02T16:39:25",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157665702_69",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1072,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9837,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T164001_1165",
+    "timestamp": "2026-12-02T16:40:01",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157676945_70",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1073,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9838,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 304,
+        "perda_atual": 0.0339,
+        "perda_nova": 0.0339,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261202T164041_1166",
+    "timestamp": "2026-12-02T16:40:41",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796157762682_73",
+    "profile_key": "rigido",
+    "items_count": 1,
+    "curation_decision": "IPPON",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "rigido",
+      "fps_analyzed": 60,
+      "tps_analyzed": 1,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 1.0,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/tmp/senpai_uploads/upload_1796156450_M. VENTURA x E.ZIM.mp4"
+        ],
+        "amostras": 10,
+        "perda_atual": 0.1003,
+        "perda_nova": 0.1003,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 11,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "11 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135102_1167",
+    "timestamp": "2026-12-03T13:51:02",
+    "reviewer_dan": 3,
+    "reviewer_dan_name": "3º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315964388_0",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1074,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9846,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_m1DmeDCq1pk.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4"
+        ],
+        "amostras": 205,
+        "perda_atual": 0.0463,
+        "perda_nova": 0.0463,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135130_1168",
+    "timestamp": "2026-12-03T13:51:30",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316054894_15",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1075,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9863,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4"
+        ],
+        "amostras": 258,
+        "perda_atual": 0.0447,
+        "perda_nova": 0.0447,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135202_1169",
+    "timestamp": "2026-12-03T13:52:02",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315982940_5",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1076,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9863,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4"
+        ],
+        "amostras": 258,
+        "perda_atual": 0.0447,
+        "perda_nova": 0.0447,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135310_1170",
+    "timestamp": "2026-12-03T13:53:10",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_irpZFwliB1w.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316092488_19",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1077,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9863,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135404_1171",
+    "timestamp": "2026-12-03T13:54:04",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_irpZFwliB1w.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316098305_21",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1078,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9864,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135443_1172",
+    "timestamp": "2026-12-03T13:54:43",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315971034_2",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1079,
+      "tps_analyzed": 30,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9864,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 104,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "104 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135523_1173",
+    "timestamp": "2026-12-03T13:55:23",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316023510_8",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "IPPON",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1079,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9864,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135604_1174",
+    "timestamp": "2026-12-03T13:56:04",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316019923_7",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1080,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9864,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135639_1175",
+    "timestamp": "2026-12-03T13:56:39",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316061401_17",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1081,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9864,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135712_1176",
+    "timestamp": "2026-12-03T13:57:12",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315968071_1",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1082,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9865,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T135803_1177",
+    "timestamp": "2026-12-03T13:58:03",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315977421_4",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1083,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9865,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T140011_1178",
+    "timestamp": "2026-12-03T14:00:11",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315986356_6",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1084,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9865,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T152913_1179",
+    "timestamp": "2026-12-03T15:29:13",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316026610_9",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1085,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9865,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T152942_1180",
+    "timestamp": "2026-12-03T15:29:42",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316029731_10",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1086,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9865,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T153034_1181",
+    "timestamp": "2026-12-03T15:30:34",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316033374_11",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1087,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9866,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 105,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "105 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T153302_1182",
+    "timestamp": "2026-12-03T15:33:02",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316037438_12",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "INVALID_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1088,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9866,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T153406_1183",
+    "timestamp": "2026-12-03T15:34:06",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316041112_13",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1089,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9866,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T153622_1184",
+    "timestamp": "2026-12-03T15:36:22",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316048258_14",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1090,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9866,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T154008_1185",
+    "timestamp": "2026-12-03T15:40:08",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316058290_16",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1091,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9866,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T154043_1186",
+    "timestamp": "2026-12-03T15:40:43",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_iK42CYZdkR4.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316064353_18",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1092,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9867,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T154138_1187",
+    "timestamp": "2026-12-03T15:41:38",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_irpZFwliB1w.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316095512_20",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1093,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9867,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T154212_1188",
+    "timestamp": "2026-12-03T15:42:12",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_irpZFwliB1w.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796316101569_22",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1094,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9867,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261203T154251_1189",
+    "timestamp": "2026-12-03T15:42:51",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_cx9PvA0eg9A.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796315974444_3",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1095,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9867,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_PQEUJf2l6sc.mp4",
+          "data/videos/internet_ZUcw6ugd4wU.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nA3nv5GpkcU.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 327,
+        "perda_atual": 0.0377,
+        "perda_nova": 0.0377,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
   }
 ]

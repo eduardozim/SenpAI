@@ -348,6 +348,8 @@ FREEZE_SEC = 1.0            # o quadro do impacto fica congelado por este tempo 
 # Versão do desenho dos cortes: cortes de versão anterior são refeitos uma vez (se o vídeo original existir)
 # v2: 1 s congelado no impacto, nome do golpe na moldura e ponto do alvo atingido no oponente
 CLIP_VERSION = 2
+CLIP_MAX_HEIGHT = 720       # altura máxima dos cortes da curadoria (vídeos menores não são aumentados)
+CLIP_CRF = 24              # qualidade H.264 dos cortes (17 = vídeo anotado final; 24 = revisão do golpe)
 STRIKE_NAMES = ("MEN", "KOTE", "DO", "TSUKI")
 
 
@@ -559,7 +561,8 @@ def extract_strike_subclip(
     out.release()
 
     try:
-        ensure_browser_compatible_video(output_path)
+        # 720p e CRF 24: nítido para revisar o golpe e ~8x menor que 1080p a CRF 17 (pesa menos na exportação)
+        ensure_browser_compatible_video(output_path, max_height=CLIP_MAX_HEIGHT, crf=CLIP_CRF)
     except Exception:
         pass
 
@@ -666,7 +669,7 @@ def delete_strike_clip(clip_path: Optional[str]) -> bool:
     candidates = [clip_path]
     base_name = get_cross_platform_basename(clip_path)
     if base_name:
-        candidates.append(os.path.join(DEFAULT_CLIPS_DIR, base_name))
+        candidates.append(os.path.join(get_clips_dir(), base_name))   # sandbox em modo de teste
 
     for path in candidates:
         try:

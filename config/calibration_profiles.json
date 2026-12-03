@@ -44,10 +44,10 @@
     },
     "platt_scaling": {
       "a": 1.0,
-      "b": -3.3326,
+      "b": -3.3042,
       "is_fitted": true
     },
-    "last_calibrated_at": "2026-12-01T13:08:44.511084+00:00"
+    "last_calibrated_at": "2026-12-03T19:38:59.342119+00:00"
   },
   "normal": {
     "name": "Treino Geral / Keiko (Normal)",
@@ -94,10 +94,10 @@
     },
     "platt_scaling": {
       "a": 1.0,
-      "b": -3.2983,
+      "b": -3.2697,
       "is_fitted": true
     },
-    "last_calibrated_at": "2026-12-01T13:08:21.683804+00:00"
+    "last_calibrated_at": "2026-12-03T19:38:28.289239+00:00"
   },
   "rigido": {
     "name": "Campeonato / Audit de Dan (Rígido)",
@@ -144,9 +144,9 @@
     },
     "platt_scaling": {
       "a": 1.0,
-      "b": -3.265,
+      "b": -3.2364,
       "is_fitted": true
     },
-    "last_calibrated_at": "2026-12-01T13:08:32.799675+00:00"
+    "last_calibrated_at": "2026-12-03T19:38:44.097460+00:00"
   }
 }

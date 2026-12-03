@@ -29,6 +29,16 @@ class TestMatchLabelsPageHelpers(unittest.TestCase):
         self.assertEqual((prog["classificados"], prog["lutas"], prog["treinos"], prog["descartados"]), (6, 2, 2, 2))
         self.assertTrue(page.progress_text(prog, 8).startswith("6 de 8 vídeos classificados"))
 
+    def test_unclassified_first_and_next(self):
+        entries = {"a.mp4": {"tipo": "luta", "pontos": []}, "b.mp4": {}, "c.mp4": {"tipo": "kihon", "ignorar": True},
+                   "d.mp4": {"pontos": []}, "e.mp4": {}}
+        names = page.order_unclassified_first(["a.mp4", "b.mp4", "c.mp4", "d.mp4", "e.mp4"], entries)
+        self.assertEqual(names, ["b.mp4", "d.mp4", "e.mp4", "a.mp4", "c.mp4"])
+        self.assertEqual(page.next_unclassified(names, entries, "b.mp4"), "d.mp4")
+        self.assertEqual(page.next_unclassified(names, entries, "e.mp4"), "b.mp4", "Volta ao início")
+        self.assertEqual(page.next_unclassified(names, entries, "a.mp4"), "b.mp4")
+        self.assertIsNone(page.next_unclassified(names, {n: {"tipo": "luta"} for n in names}, "a.mp4"))
+
 
 def _labels_app(videos_dir: str, labels_path: str):
     import streamlit as st
@@ -79,6 +89,31 @@ class TestMatchLabelsPageRender(unittest.TestCase):
             self.assertEqual((saved["tipo"], saved["ignorar"]), ("kakari_geiko", True))
             self.assertTrue(any("Kakari-geiko" in s.value for s in at.success))
             self.assertIn("Kakari-geiko", at.selectbox[0].format_func(at.selectbox[0].value))
+
+    def test_save_jumps_to_next_unclassified(self):
+        from streamlit.testing.v1 import AppTest
+        from src.utils.demo_generator import generate_demo_kendo_video
+
+        with tempfile.TemporaryDirectory() as tmp:
+            videos_dir = os.path.join(tmp, "videos")
+            os.makedirs(videos_dir)
+            for n in ("a_luta.mp4", "b_treino.mp4", "c_outro.mp4"):
+                generate_demo_kendo_video(os.path.join(videos_dir, n), duration_sec=1, fps=30)
+            labels_path = os.path.join(tmp, "gabarito.json")
+            at = AppTest.from_function(_labels_app, args=(videos_dir, labels_path), default_timeout=60)
+            at.run()
+            data = wl.load_match_labels(labels_path)
+            data["videos"]["a_luta.mp4"].update(tipo="luta", origem="manual")
+            wl.save_match_labels(data, labels_path)
+            at = AppTest.from_function(_labels_app, args=(videos_dir, labels_path), default_timeout=60)   # tela aberta de novo
+            at.run()
+            self.assertEqual(at.selectbox[0].options[-1].endswith("a_luta.mp4"), True, "Classificado vai para o fim")
+            self.assertEqual(at.selectbox[0].value, "b_treino.mp4")
+            at.selectbox(key="labels_tipo_b_treino.mp4").set_value("kihon")
+            [b for b in at.button if "Salvar tipo" in b.label][0].click().run()
+            self.assertFalse(at.exception, [e.value for e in at.exception])
+            self.assertEqual(at.selectbox[0].value, "c_outro.mp4", "Depois de salvar, vai para o próximo não classificado")
+            self.assertTrue(any("Kihon" in s.value for s in at.success))
 
 
 def _golden_panel_app(labels_path: str):

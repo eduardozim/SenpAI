@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "tipo": "regressao_logistica_l2",
+  "trained_at": "2026-12-03T16:01:21",
+  "features": [
+    "pulso_dir_vel_pico",
+    "pulso_esq_vel_pico",
+    "pulsos_sincronia",
+    "desaceleracao_impacto",
+    "elevacao_maxima",
+    "amplitude_corte",
+    "maai",
+    "aproximacao",
+    "avanco_quadril",
+    "fumikomi_tornozelo",
+    "oponente_vel_pulso",
+    "visibilidade_pulsos",
+    "frames_sem_pose",
+    "shinai_vel_ponta",
+    "shinai_detectado",
+    "zanshin_deslocamento"
+  ],
+  "encoder": null,
+  "variantes_validadas": {
+    "sem_encoder": 0.121,
+    "com_encoder": 0.0921
+  },
+  "params": {
+    "mean": [
+      47.37436062824993,
+      46.34368843759784,
+      0.744983244324242,
+      0.363956365764991,
+      -0.5924679580705686,
+      0.42357500720488633,
+      2.242788705435729,
+      -0.3120792178645523,
+      8.668662780526084,
+      47.40153690855582,
+      21.248625526537474,
+      0.6895200310731159,
+      0.014643660915228809,
+      48.054954640565676,
+      0.9853263315828955,
+      0.7513976468049215
+    ],
+    "std": [
+      52.46182717734903,
+      55.67517022857007,
+      0.22010123530533865,
+      0.3800621600034268,
+      0.40258183814653065,
+      0.6687755953516598,
+      1.906360207962627,
+      4.725355781182668,
+      13.266821861582585,
+      58.26371962336599,
+      40.26065015222774,
+      0.11823195115815809,
+      0.07129075163010833,
+      34.775159424674094,
+      0.07129137053039664,
+      1.0981875033909547
+    ],
+    "weights": [
+      1.9863217187267084,
+      -2.443154938398176,
+      0.22089645163043048,
+      0.14852641823699517,
+      0.7969368701507653,
+      0.11403440387996475,
+      0.8875881377010645,
+      -0.5648088613544235,
+      -1.7665061144247216,
+      0.6053930954871798,
+      0.4338182617052333,
+      -0.21504192910319825,
+      0.3598731493370071,
+      0.36315972037989824,
+      -0.24541906214464296,
+      0.07629515070003318
+    ],
+    "bias": -0.7759595594015944
+  },
+  "threshold": 0.5611,
+  "l2": 1.0,
+  "dados": {
+    "candidatos": 1075,
+    "positivos": 30,
+    "negativos": 1045,
+    "videos": [
+      "internet_02h8igC7sPo.mp4",
+      "internet_2mUArQWvHt0.mp4",
+      "internet_3mUlr8grsic.mp4",
+      "internet_9_CpN07qgpk.mp4",
+      "internet_EJA5i76mG0s.mp4",
+      "internet_IAGbFZo_X2g.mp4",
+      "internet_KpjWDUp-5yc.mp4",
+      "internet_PQEUJf2l6sc.mp4",
+      "internet_Xr7ADDcnkOk.mp4",
+      "internet_ZUcw6ugd4wU.mp4",
+      "internet_cx9PvA0eg9A.mp4",
+      "internet_iK42CYZdkR4.mp4",
+      "internet_irpZFwliB1w.mp4",
+      "internet_kvvU8l9r0Rs.mp4",
+      "internet_m1DmeDCq1pk.mp4",
+      "internet_nA3nv5GpkcU.mp4",
+      "internet_nNT_VAEgZ2k.mp4",
+      "internet_ptKlU1qV5jU.mp4",
+      "internet_t9g--2djqL4.mp4",
+      "internet_wIj7dnD_eyU.mp4",
+      "internet_xWwnza7khAE.mp4"
+    ]
+  },
+  "validacao_por_video": {
+    "sem_filtro": {
+      "precisao": 0.0279,
+      "recall": 1.0,
+      "f1": 0.0543
+    },
+    "com_filtro": {
+      "precisao": 0.0677,
+      "recall": 0.5667,
+      "f1": 0.121
+    }
+  }
+}

@@ -8,7 +8,8 @@ então o que é apagado é exatamente o que é exportado e o que a importação 
   (perfis de calibração e base de conhecimento). Antes, grava uma cópia de segurança em data/backups/.
 - exportar (export_training_zip): .zip com manifest.json (lista de arquivos, tamanhos e SHA-256) e os
   arquivos nos mesmos caminhos. Fica de fora só o que é cache/derivado ou grande demais e recuperável:
-  cache de poses, vídeos baixados da internet e pastas runs/ do YOLO.
+  cache de poses, vídeos baixados da internet e pastas runs/ do YOLO. Dos cortes da curadoria, só vão os
+  que uma dúvida da fila ainda usa (os das dúvidas resolvidas já viraram revisão e rótulo).
 - importar (import_training_zip): RESTAURA o estado do pacote (não mistura). Valida o manifest e cada
   arquivo, grava uma cópia de segurança do estado atual, apaga e extrai. Pacotes antigos (sem manifest)
   seguem pelo importador legado, que mescla.
@@ -102,9 +103,35 @@ def _excluded(rel: str) -> bool:
     return any(x in rel if x.startswith("/") else rel.startswith("/" + x) for x in EXPORT_EXCLUDES)
 
 
+CLIPS_STORE = "data/active_learning_clips"
+
+
+def _queue_clip_names(root: str) -> Optional[set]:
+    """Cortes que algum item da Fila de Curadoria usa (None se a fila não puder ser lida: aí tudo vai)."""
+    try:
+        with open(_abs(root, "data/active_learning_queue.json"), "r", encoding="utf-8") as f:
+            queue = json.load(f)
+    except FileNotFoundError:
+        return set()
+    except Exception:
+        return None
+    names = set()
+    for it in queue if isinstance(queue, list) else []:
+        if isinstance(it, dict):
+            for c in (it.get("clip_path"), (it.get("strike_data") or {}).get("clip_path")):
+                if c:
+                    names.add(str(c).replace("\\", "/").rsplit("/", 1)[-1].lower())
+    return names
+
+
 def iter_training_files(root: Optional[str] = None, for_export: bool = True) -> Iterable[str]:
-    """Caminhos relativos (com /) de todos os arquivos de treinamento existentes."""
+    """
+    Caminhos relativos (com /) de todos os arquivos de treinamento existentes.
+    Na exportação, dos cortes da curadoria só vão os que uma dúvida da fila ainda usa: os das dúvidas já
+    resolvidas não ensinam mais nada (a decisão está nas revisões e no Banco Único) e eram quase todo o pacote.
+    """
     root = get_root(root)
+    clip_names = _queue_clip_names(root) if for_export else None
     for rel, _ in TRAINING_STORES:
         p = _abs(root, rel)
         if os.path.isfile(p):
@@ -116,8 +143,11 @@ def iter_training_files(root: Optional[str] = None, for_export: bool = True) -> 
                     if name.endswith(".tmp"):
                         continue
                     r = _norm(os.path.relpath(os.path.join(dirpath, name), root))
-                    if not (for_export and _excluded(r)):
-                        yield r
+                    if for_export and _excluded(r):
+                        continue
+                    if clip_names is not None and r.startswith(CLIPS_STORE + "/") and name.lower() not in clip_names:
+                        continue
+                    yield r
 
 
 def _sha256(path: str) -> str:

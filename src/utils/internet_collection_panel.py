@@ -141,6 +141,31 @@ def _render_api_keys_form() -> None:
             st.rerun()
 
 
+def _render_collection_needs(ic_mod, prioridade_luta: bool) -> None:
+    """O que o ciclo de treino já tem de cada modalidade × a meta, e quantos candidatos esperam download."""
+    try:
+        rows = ic_mod.collection_needs()
+    except Exception as e:
+        st.caption(f"Não foi possível contar os vídeos por modalidade: {e}")
+        return
+    if not rows:
+        return
+    meta = ic_mod.META_VIDEOS_POR_MODALIDADE
+    faltam = [r for r in rows if r["videos"] < meta]
+    titulo = (f"🎯 O que falta ao ciclo de treino: {len(faltam)} modalidade(s) com menos de {meta} vídeos"
+              if faltam else f"🎯 Todas as modalidades encontradas já têm {meta} vídeos ou mais")
+    with st.expander(titulo, expanded=False):
+        st.caption(("A coleta está em \"Lutas primeiro\": as modalidades abaixo só são baixadas quando acabarem as lutas. "
+                    if prioridade_luta else
+                    "Os próximos downloads seguem esta ordem, revezando entre as modalidades. ")
+                   + f"Com menos de {meta} vídeos, a validação do classificador de modalidade não consegue aprender a classe.")
+        st.dataframe(
+            [{"Modalidade": r["modalidade"].replace("_", " "), "Vídeos no ciclo": r["videos"],
+              "Meta": r["meta"], "Situação": "✅" if r["videos"] >= r["meta"] else f"faltam {r['meta'] - r['videos']}",
+              "Candidatos à espera": r["candidatos"]} for r in rows],
+            hide_index=True, width="stretch")
+
+
 def render_live_collection() -> None:
     """Bloco ao vivo da coleta (texto + vídeo): modo da IA, fontes de busca, controles e atividade."""
     from src.engine import web_research as wr
@@ -205,6 +230,7 @@ def render_internet_collection_panel() -> None:
     m3.metric("Disco (GB)", st_now["disco_gb"])
 
     v = cfg["videos"]
+    _render_collection_needs(ic, prioridade_luta=bool(v.get("prioridade_luta", False)))
     with st.form("i15_cfg"):
         baixar = st.checkbox("Permitir download dos vídeos encontrados", value=bool(v.get("baixar")),
                              help="Desligado por padrão: termos de uso das plataformas e direito de imagem dos atletas.")
@@ -214,8 +240,14 @@ def render_internet_collection_panel() -> None:
         dur = k2.number_input("Duração máxima (min)", 1, 180, int(v.get("max_duracao_min", 20)))
         por_ciclo = k3.number_input("Downloads por rodada", 0, 50, int(v.get("max_downloads_por_ciclo", 3)))
         intervalo = st.number_input("Intervalo entre rodadas da procura (min)", 1, 240, int(v.get("intervalo_sessao_min", 15)))
+        prio_opts = ["O que mais falta ao ciclo de treino (recomendado)", "Lutas primeiro"]
+        prio = st.radio("Ordem dos downloads", prio_opts, index=1 if v.get("prioridade_luta") else 0, horizontal=True,
+                        help="Recomendado: baixa primeiro as modalidades com menos vídeos, até 3 de cada, revezando "
+                             "entre elas; é o que o classificador de modalidade precisa para aprender. "
+                             "\"Lutas primeiro\" é a regra antiga.")
         if st.form_submit_button("Salvar"):
             v.update(baixar=baixar, somente_creative_commons=only_cc, limite_disco_gb=float(limite),
-                     max_duracao_min=int(dur), max_downloads_por_ciclo=int(por_ciclo), intervalo_sessao_min=int(intervalo))
+                     max_duracao_min=int(dur), max_downloads_por_ciclo=int(por_ciclo), intervalo_sessao_min=int(intervalo),
+                     prioridade_luta=(prio == prio_opts[1]))
             ic.save_config(cfg)
             st.success("Configuração salva.")

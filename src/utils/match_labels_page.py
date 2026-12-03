@@ -76,6 +76,22 @@ def entry_status(entry: Optional[Dict[str, Any]]) -> str:
     return video_type_label(wl.entry_video_type(entry)).split(" (")[0]
 
 
+def order_unclassified_first(names: List[str], entries: Dict[str, Any]) -> List[str]:
+    """Lista do seletor: os não classificados primeiro (é neles que o gabarito ainda ensina algo), cada grupo em ordem alfabética."""
+    from src.analytics.modality_classifier import is_classified
+    return sorted(names, key=lambda n: (is_classified(entries.get(n)), n))
+
+
+def next_unclassified(names: List[str], entries: Dict[str, Any], current: str) -> Optional[str]:
+    """Próximo vídeo não classificado depois de `current` na ordem da lista (volta ao início); None se não houver."""
+    from src.analytics.modality_classifier import is_classified
+    pending = [n for n in names if n != current and not is_classified(entries.get(n))]
+    if not pending:
+        return None
+    after = [n for n in pending if n > current]
+    return after[0] if after else pending[0]
+
+
 # ------------------------------------------------------------------------------
 # Tela
 # ------------------------------------------------------------------------------
@@ -125,7 +141,11 @@ def render_match_labels_page(
         return entry_status(e)
 
     by_name = {os.path.basename(v): v for v in videos}
-    names = list(by_name.keys())
+    names = order_unclassified_first(list(by_name.keys()), data["videos"])
+    # Depois de salvar, a tela vai sozinha para o próximo vídeo não classificado (definido antes do selectbox)
+    pending = st.session_state.pop("labels_next_video", None)
+    if pending in by_name:
+        st.session_state["labels_selected_video"] = pending
     name = st.selectbox(
         "Vídeo",
         options=names,
@@ -168,6 +188,9 @@ def render_match_labels_page(
                 saved.pop("observacoes")
             data["videos"][name] = saved
             wl.save_match_labels(data, labels_path)
+            nxt = next_unclassified(names, data["videos"], name)
+            if nxt:
+                st.session_state["labels_next_video"] = nxt
             st.session_state["labels_flash"] = (
                 f"Salvo como {video_type_label(tipo)}."
                 + (" O vídeo vira rótulo dessa modalidade." if tipo not in (wl.VIDEO_TYPE_LUTA, wl.VIDEO_TYPE_DISCARD) else "")

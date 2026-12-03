@@ -29,9 +29,10 @@ def _populate(root):
     _w(root, "data/label_bank.json", {"versao": 1, "rotulos": {"a": {}, "b": {}, "c": {}}})
     _w(root, "data/match_labels/gabarito_lutas.json", {"videos": {"l1.mp4": {"pontos_completos": True}, "l2.mp4": {}}})
     _w(root, "data/benchmark_golden/golden_matches.json", {"versao": 1, "lutas": {"l1.mp4": {}}})
-    _w(root, "data/active_learning_queue.json", [{"id": "q"}])
+    _w(root, "data/active_learning_queue.json", [{"id": "q", "clip_path": "data/active_learning_clips/c1_corte.mp4"}])
     _w(root, "data/active_learning_curated_history.json", [{"id": "h"}])
     _w(root, "data/active_learning_clips/c1_corte.mp4", b"\x00clip")
+    _w(root, "data/active_learning_clips/c2_orfao_corte.mp4", b"\x00orfao")   # dúvida já resolvida: não vai no pacote
     _w(root, "data/training_cycles.jsonl", '{"id": "c1"}\n{"id": "c2"}\n')
     _w(root, "data/models/strike_filter/active.json", {"path": "m.json"})
     _w(root, "data/models/strike_filter/m.json", {"w": [1, 2]})
@@ -79,7 +80,7 @@ class TestTrainingDataset(unittest.TestCase):
                     "data/active_learning_clips/c1_corte.mp4", "data/models/strike_filter/m.json",
                     "data/internet/catalogo.json", "config/calibration_profiles.json"):
             self.assertIn(rel, names)
-        for rel in ("data/videos/internet_v1.mp4",
+        for rel in ("data/videos/internet_v1.mp4", "data/active_learning_clips/c2_orfao_corte.mp4",
                     "data/models/strike_filter/runs/r1/weights.bin", "data/feature_cache/k.pkl.gz", "config/settings.json"):
             self.assertNotIn(rel, names)
         self.assertEqual(manifest["resumo"]["rotulos_no_banco"], 3)

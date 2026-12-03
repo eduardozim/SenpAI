@@ -117,7 +117,18 @@ def step_cache(pipeline, videos: List[str], labels_path: Optional[str] = None) -
                    "(nenhum vídeo é apagado).")
     if failed:
         detail += f" Falhas: {len(failed)}."
-    return {"status": "ok" if not failed else "falhou", "detalhe": detail, "novos": new, "ignorados": len(ignored), "falhas": failed[:5]}
+    # Cortes da curadoria que nenhuma dúvida usa mais (resolvida, recusada ou fila limpa): só ocupam espaço
+    orphans = {"apagados": 0, "bytes": 0}
+    try:
+        from src.engine.active_learning import remove_orphan_clips
+        orphans = remove_orphan_clips()
+        if orphans["apagados"]:
+            detail += (f" {orphans['apagados']} corte(s) da curadoria sem dúvida pendente apagado(s) "
+                       f"({orphans['bytes'] / 1e6:.0f} MB).")
+    except Exception as e:
+        log_event("WARNING", f"Limpeza dos cortes órfãos da curadoria falhou: {e}", "training_cycle")
+    return {"status": "ok" if not failed else "falhou", "detalhe": detail, "novos": new, "ignorados": len(ignored),
+            "falhas": failed[:5], "cortes_orfaos_apagados": orphans["apagados"]}
 
 
 def step_preprocess(pipeline, videos_dir: str) -> Dict[str, Any]:
