@@ -620,13 +620,14 @@ def enqueue_ambiguous(report: Dict[str, Any], sampler=None, profile_key: str = "
     if sampler is None:
         from src.engine.active_learning import UncertaintySampler
         sampler = UncertaintySampler()
-    from src.utils.strike_clip_manager import extract_strike_subclip, DEFAULT_CLIPS_DIR
+    from src.utils.strike_clip_manager import extract_strike_subclip, DEFAULT_CLIPS_DIR, CLIP_VERSION
     count = 0
     for ev in ambiguous:
         clip = None
         try:
             clip_out = os.path.join(DEFAULT_CLIPS_DIR, f"unc_weak_{int(time.time() * 1000)}_{ev['impact_frame']}_corte.mp4")
-            clip = extract_strike_subclip(report["video_path"], clip_out, target_time_sec=ev["time_sec"])
+            clip = extract_strike_subclip(report["video_path"], clip_out, target_time_sec=ev["time_sec"],
+                                          strike_type=str(ev.get("strike_type") or "GOLPE"))
         except Exception as e:
             log_event("WARNING", f"Corte do lance ambíguo falhou: {e}", "weak_labels")
         enqueued = sampler.evaluate_and_enqueue(
@@ -638,6 +639,7 @@ def enqueue_ambiguous(report: Dict[str, Any], sampler=None, profile_key: str = "
                 "timestamp_seconds": ev["time_sec"],
                 "timestamp": ev.get("timestamp"),
                 "impact_frame": ev["impact_frame"],
+                "clip_versao": CLIP_VERSION,
                 "notes": f"{WEAK_LABEL_NOTE}: {ev['reason']}"
             },
             confidence=0.5,  # força a faixa de incerteza: quem decide é o revisor

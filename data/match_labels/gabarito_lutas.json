@@ -1,0 +1,618 @@
+{
+  "versao": 1,
+  "videos": {
+    "internet_02h8igC7sPo.mp4": {
+      "origem": "manual",
+      "aka": "0",
+      "shiro": "2",
+      "pontos_completos": true,
+      "inverter_aka_shiro": false,
+      "tipo": "luta",
+      "ignorar": false,
+      "pontos": [
+        {
+          "kenshi": "SHIRO",
+          "tecnica": "KOTE",
+          "tempo": "02:26.794"
+        },
+        {
+          "kenshi": "SHIRO",
+          "tecnica": "MEN",
+          "tempo": "03:09.055"
+        }
+      ],
+      "observacoes": ""
+    },
+    "internet_2mUArQWvHt0.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_3mUlr8grsic.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_7VEsMGimqBA.mp4": {
+      "origem": "manual",
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "inverter_aka_shiro": false,
+      "tipo": "descartar",
+      "ignorar": true,
+      "pontos": [],
+      "observacoes": ""
+    },
+    "internet_8NKJpDinRok.mp4": {
+      "origem": "manual",
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "inverter_aka_shiro": false,
+      "tipo": "kihon",
+      "ignorar": true,
+      "pontos": [],
+      "observacoes": ""
+    },
+    "internet_9_CpN07qgpk.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_DwSIcUdSREo.mp4": {
+      "origem": "manual",
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "inverter_aka_shiro": false,
+      "tipo": "descartar",
+      "ignorar": true,
+      "pontos": [],
+      "observacoes": ""
+    },
+    "internet_EJA5i76mG0s.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_IAGbFZo_X2g.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_KpjWDUp-5yc.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_PQEUJf2l6sc.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_Xr7ADDcnkOk.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_ZUcw6ugd4wU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_kvvU8l9r0Rs.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_m1DmeDCq1pk.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_nA3nv5GpkcU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_nNT_VAEgZ2k.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_ptKlU1qV5jU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_t9g--2djqL4.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_wIj7dnD_eyU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_xWwnza7khAE.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_0QxoKEC8Rl8.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "kirikaeshi",
+      "ignorar": true
+    },
+    "internet_2KRPXrTJL_k.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "bokuto_kihon_waza",
+      "ignorar": true
+    },
+    "internet_8XGJJQ8VxZs.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "kakari_geiko",
+      "ignorar": true
+    },
+    "internet_CQ6IcTfRYDI.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_DgExV6hzsls.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "ashi_sabaki",
+      "ignorar": true
+    },
+    "internet_GbphJQzEUtw.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_H8QUt0FgffQ.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_Hnj_kDfekWA.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_L5W5e2t6alw.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "waza_geiko",
+      "ignorar": true
+    },
+    "internet_LOpnTokjBZ8.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "bokuto_kihon_waza",
+      "ignorar": true
+    },
+    "internet_NvRNWW76IV4.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "uchikomi_geiko",
+      "ignorar": true
+    },
+    "internet_WG8A126XvuI.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "uchikomi_geiko",
+      "ignorar": true
+    },
+    "internet_Zn6W-9Kp3Xc.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "shinsa",
+      "ignorar": true
+    },
+    "internet__rhoanFdez8.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "shinsa",
+      "ignorar": true
+    },
+    "internet_g9JkldXsmWU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "kakari_geiko",
+      "ignorar": true
+    },
+    "internet_hNSZijZPibQ.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "waza_geiko",
+      "ignorar": true
+    },
+    "internet_iumArehFtL4.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "uchikomi_geiko",
+      "ignorar": true
+    },
+    "internet_jSN2vMueX2A.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "kirikaeshi",
+      "ignorar": true
+    },
+    "internet_jmXIqxvy_ho.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_nG0Az_0QHlY.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "nihon_kendo_kata",
+      "ignorar": true
+    },
+    "internet_wnJQFwq4EYM.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "uchikomi_geiko",
+      "ignorar": true
+    },
+    "internet_A1ksxhWv7Cg.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "nihon_kendo_kata",
+      "ignorar": true
+    },
+    "internet_GkpFfJrmLdA.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "kakari_geiko",
+      "ignorar": true
+    },
+    "internet_IBmID7X6Tqo.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_O4Pd_mHYleY.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_Q3hSzJfQvc4.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_QY4ehaou4Vk.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "kakari_geiko",
+      "ignorar": true
+    },
+    "internet_TfYULj5tSLc.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_UOolpjGoLzw.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_XCvJUMYeCOU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_aBNYjZoFZG8.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_bhFUuy6oBb0.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_blWOsR03VhI.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_c2S_JuxS7mI.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "ashi_sabaki",
+      "ignorar": true
+    },
+    "internet_cx9PvA0eg9A.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_iK42CYZdkR4.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_iQK_hd68qqU.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "shinsa",
+      "ignorar": true
+    },
+    "internet_irpZFwliB1w.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "luta",
+      "ignorar": false
+    },
+    "internet_kKfpv13P9b0.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "ashi_sabaki",
+      "ignorar": true
+    },
+    "internet_nGDHEwm-mFQ.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_pNxIvZMN36I.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    },
+    "internet_pPBkME3fHMY.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "ji_geiko",
+      "ignorar": true
+    },
+    "internet_rwMA8eMJcic.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "uchikomi_geiko",
+      "ignorar": true
+    },
+    "internet_wHF7nYW-5Fg.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "nihon_kendo_kata",
+      "ignorar": true
+    },
+    "internet_y0N-cItBHZ8.mp4": {
+      "aka": "",
+      "shiro": "",
+      "pontos_completos": false,
+      "pontos": [],
+      "origem": "manual",
+      "tipo": "descartar",
+      "ignorar": true
+    }
+  }
+}

@@ -655,11 +655,13 @@ class HighQualityVideoWriter:
             self._cv_writer = None
 
 
-def ensure_browser_compatible_video(video_path: str) -> bool:
+def ensure_browser_compatible_video(video_path: str, max_height: Optional[int] = None, crf: int = 17) -> bool:
     """
     Garante que o arquivo de vídeo MP4 gerado pelo OpenCV (originalmente em codec MPEG-4 / mp4v / FMP4)
     seja transcodificado de forma síncrona e com alta taxa de bits (CRF 17 / 8 Mbps+) para H.264
     (AVC1 com pixel format YUV420p e flag +faststart), preservando nitidez total nas etiquetas dos Kenshis.
+    max_height reduz a altura (sem aumentar vídeos menores) e crf troca a qualidade: os cortes da curadoria
+    usam 720p e CRF 24, cerca de 8 vezes menores que 1080p a CRF 17, e continuam nítidos para revisar o golpe.
     """
     if not video_path or not os.path.exists(video_path) or os.path.getsize(video_path) == 0:
         return False
@@ -702,25 +704,27 @@ def ensure_browser_compatible_video(video_path: str) -> bool:
     except Exception:
         calc_timeout = 1800
 
+    # Taxa para os codificadores sem CRF: a de sempre na qualidade máxima, menor nos cortes compactos
+    compact = bool(max_height) or int(crf) > 17
+    bitrate, maxrate = ("2M", "3M") if compact else ("8M", "12M")
     for enc in encoders:
         cmd = [
             ffmpeg_bin, "-y",
             "-i", video_path,
             "-vcodec", enc,
-            "-vf", "pad=ceil(iw/2)*2:ceil(ih/2)*2",  # Garante largura e altura pares obrigatórias no yuv420p
+            "-vf", (f"scale=-2:'min({int(max_height)},ih)'," if max_height else "")
+            + "pad=ceil(iw/2)*2:ceil(ih/2)*2",  # Garante largura e altura pares obrigatórias no yuv420p
             "-pix_fmt", "yuv420p",
             "-c:a", "aac",
             "-b:a", "128k",
             "-movflags", "+faststart",
         ]
         if enc == "libx264":
-            cmd.extend(["-crf", "17", "-preset", "veryfast"])
+            cmd.extend(["-crf", str(int(crf)), "-preset", "veryfast"])
         elif enc == "h264_nvenc":
-            cmd.extend(["-cq", "18", "-b:v", "8M", "-maxrate", "12M"])
-        elif enc == "h264_mf":
-            cmd.extend(["-b:v", "8M"])
+            cmd.extend(["-cq", str(int(crf) + 1), "-b:v", bitrate, "-maxrate", maxrate])
         else:
-            cmd.extend(["-b:v", "8M"])
+            cmd.extend(["-b:v", bitrate])
         cmd.append(tmp_converted)
 
         try:

@@ -123,6 +123,10 @@ def collect_windows(max_windows: int = 60000, seed: int = 7) -> Tuple[np.ndarray
                 data = pickle.load(f)
         except Exception:
             continue
+        # A pasta também guarda o rastreamento do Modo Treinamento (chave "tracks", sem aka/shiro): não é luta.
+        if not isinstance(data, dict) or not isinstance(data.get("aka_history"), list) \
+                or not isinstance(data.get("shiro_history"), list):
+            continue
         video = str(data.get("video_name") or name)
         if wl.is_entry_ignored(labels.get(video)):
             continue

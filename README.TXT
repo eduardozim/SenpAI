@@ -754,11 +754,30 @@ mudanças, consulte o arquivo manual.md.
     excluir exercícios, ver a cobertura das métricas e baixar/carregar o catálogo.
 
 - Fila de Curadoria na Governança de Treinamento:
-  • Transferida de Perfis de Calibração para logo após o Ciclo de Treino.
+  • Transferida de Perfis de Calibração para a Governança (item 3, antes do Ciclo de Treino).
   • O Eixo 4 de Perfis de Calibração passa a se chamar Golden Benchmark.
+  • Cortes dos golpes: 1 s congelado no impacto, nome do golpe na moldura (MEN, KOTE,
+    DO, TSUKI) e círculo no ponto atingido do oponente.
   • Seleção "Qual golpe foi?" pré-marcada com o golpe identificado: se a tentativa foi
     de outro golpe (ex.: TSUKI no lugar de MEN), o árbitro corrige e decide Ippon ou
     Golpe Inválido; a correção também ensina o classificador de técnica.
+
+- Coleta da internet pelo que falta ao ciclo de treino:
+  • Os downloads vão primeiro para as modalidades com menos vídeos, revezando entre
+    elas até cada uma ter 3 (antes, só lutas eram baixadas e as modalidades de treino
+    nunca chegavam ao classificador). Vídeos de 1 min ou mais vêm antes dos curtos.
+  • Painel da coleta: quadro "O que falta ao ciclo de treino" e opção "Ordem dos
+    downloads" ("Lutas primeiro" mantém a regra antiga).
+  • Novas buscas: kihon, bokuto kihon waza, waza geiko e yakusoku geiko.
+
+- Gabarito de Lutas: os vídeos não classificados aparecem primeiro na lista e, ao
+  salvar o tipo, a tela vai sozinha para o próximo não classificado.
+
+- Exportação do treinamento enxuta:
+  • Só vão os cortes da curadoria que uma dúvida pendente usa; os cortes novos saem
+    em 720p compacto (~4x menores). Com a fila vazia, o pacote caiu de ~590 MB para ~8 MB.
+  • O ciclo de treino apaga os cortes sem dúvida pendente, e a fila apaga na hora o
+    corte de uma dúvida que ela recusa (luta analisada de novo).
 
 -------------------------------------------------------------------------------
 

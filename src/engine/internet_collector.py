@@ -61,13 +61,14 @@ DEFAULT_CONFIG: Dict[str, Any] = {
         "consultas": [
             "kendo world championship final", "kendo shiai all japan championship", "kendo kirikaeshi",
             "kendo suburi", "kendo kakari geiko", "kendo uchikomi geiko", "kendo ji geiko", "kendo nihon kendo kata",
-            "kendo ashi sabaki", "kendo oji waza", "kendo shinsa exam",
+            "kendo ashi sabaki", "kendo oji waza", "kendo shinsa exam", "kendo kihon practice",
+            "bokuto ni yoru kendo kihon waza", "kendo waza geiko", "kendo yakusoku geiko",
         ],
         "max_por_consulta": 5,
         "max_duracao_min": 20,
         "limite_disco_gb": 10.0,
         "max_downloads_por_ciclo": 3,
-        "prioridade_luta": True,   # lutas (shiai) primeiro: têm golpes para revisar e pontos para o gabarito
+        "prioridade_luta": False,  # False: baixa o que mais falta ao ciclo de treino; True: lutas (shiai) primeiro
         "baixar": False,
         "somente_creative_commons": True,
         "intervalo_sessao_min": 15,
@@ -449,21 +450,86 @@ def _license_ok(item: Dict[str, Any], only_cc: bool) -> bool:
     return (not only_cc) or "creative commons" in str(item.get("licenca") or "").lower()
 
 
-def download_order(catalog: Dict[str, Dict[str, Any]], cfg: Dict[str, Any]) -> List[Tuple[str, Dict[str, Any]]]:
+# Vídeos por modalidade para o ciclo de treino aproveitar: a validação do classificador de modalidade tira um
+# vídeo por vez, então com 1 vídeo só a classe nunca é aprendida; com 3, sempre sobram 2 para treinar.
+META_VIDEOS_POR_MODALIDADE = 3
+# Vídeos mais curtos que isto rendem só 1 ou 2 trechos de 10 s para o classificador: ficam para depois
+MIN_DURACAO_UTIL_S = 60
+
+
+def _modality_key(value: Optional[str]) -> Optional[str]:
+    """Modalidade como o classificador conta: shiai e shiai-geiko viram "luta"."""
+    if not value:
+        return None
+    from src.engine import weak_labels as wl
+    from src.engine.label_bank import LUTA_MODALITY
+    return LUTA_MODALITY if value in wl.LUTA_ALIASES else value
+
+
+def modality_video_counts(catalog: Optional[Dict[str, Dict[str, Any]]] = None) -> Dict[str, int]:
     """
-    Ordem de download dos candidatos. Com "prioridade_luta" (padrão), lutas (shiai) vêm primeiro: são elas que
-    têm golpes para revisar e pontos para o gabarito. Depois, a modalidade com menos vídeos baixados, para equilibrar.
+    Quantos vídeos cada modalidade já tem para o ciclo de treino: os rótulos de modalidade do Banco Único
+    (Modo Treinamento, gabarito e título dos vídeos coletados), mais os baixados que ainda não chegaram ao banco.
     """
-    baixados: Dict[str, int] = {}
+    videos: Dict[str, set] = {}
+    try:
+        from src.engine.label_bank import LabelBank
+        for lb in LabelBank().modality_labels():
+            k = _modality_key(lb.get("value"))
+            if k:
+                videos.setdefault(k, set()).add(lb["video_name"])
+    except Exception as e:
+        log_event("WARNING", f"Contagem de modalidades pelo Banco Único falhou: {e}", "internet_collector")
+    for it in (catalog or {}).values():
+        k = _modality_key(it.get("modalidade_titulo"))
+        if it.get("status") == "baixado" and k and it.get("arquivo"):
+            videos.setdefault(k, set()).add(it["arquivo"])
+    return {k: len(v) for k, v in videos.items()}
+
+
+def collection_needs(catalog: Optional[Dict[str, Dict[str, Any]]] = None) -> List[Dict[str, Any]]:
+    """Para a tela: por modalidade, vídeos que o ciclo já tem, a meta e os candidatos à espera de download."""
+    catalog = load_catalog() if catalog is None else catalog
+    have = modality_video_counts(catalog)
+    waiting: Dict[str, int] = {}
     for it in catalog.values():
-        if it.get("status") == "baixado":
-            m = it.get("modalidade_titulo") or "?"
-            baixados[m] = baixados.get(m, 0) + 1
-    luta_first = bool(cfg.get("prioridade_luta", True))
-    order = list(catalog.items())
-    order.sort(key=lambda kv: (0 if luta_first and kv[1].get("modalidade_titulo") == "luta" else 1,
-                               baixados.get(kv[1].get("modalidade_titulo") or "?", 0)))
-    return order
+        k = _modality_key(it.get("modalidade_titulo"))
+        if it.get("status") == "candidato" and k:
+            waiting[k] = waiting.get(k, 0) + 1
+    rows = [{"modalidade": k, "videos": have.get(k, 0), "meta": META_VIDEOS_POR_MODALIDADE,
+             "candidatos": waiting.get(k, 0)} for k in sorted(set(have) | set(waiting))]
+    return sorted(rows, key=lambda r: (r["videos"] >= r["meta"], r["videos"], r["modalidade"]))
+
+
+def download_order(catalog: Dict[str, Dict[str, Any]], cfg: Dict[str, Any],
+                   have: Optional[Dict[str, int]] = None) -> List[Tuple[str, Dict[str, Any]]]:
+    """
+    Ordem de download dos candidatos, pelo que mais falta ao ciclo de treino (padrão): a modalidade com menos
+    vídeos vem primeiro, contando os que já entraram na fila desta ordem. Assim, as rodadas se revezam entre
+    as modalidades em vez de baixar só lutas, e cada modalidade chega a 3 vídeos antes de qualquer uma ter muitos.
+    Na mesma modalidade, o vídeo mais curto a partir de 1 min primeiro: tende a mostrar só o exercício do título
+    e ainda rende vários trechos de 10 s; os de menos de 1 min e os sem duração informada ficam por último.
+    Com "prioridade_luta": True, volta à regra antiga (lutas primeiro, depois a modalidade com menos baixados).
+    """
+    have = dict(modality_video_counts(catalog) if have is None else have)
+    if bool(cfg.get("prioridade_luta", False)):
+        order = list(catalog.items())
+        order.sort(key=lambda kv: (0 if _modality_key(kv[1].get("modalidade_titulo")) == "luta" else 1,
+                                   have.get(_modality_key(kv[1].get("modalidade_titulo")) or "?", 0)))
+        return order
+    by_mod: Dict[Optional[str], List[Tuple[str, Dict[str, Any]]]] = {}
+    for kv in catalog.items():
+        by_mod.setdefault(_modality_key(kv[1].get("modalidade_titulo")), []).append(kv)
+    for lst in by_mod.values():
+        lst.sort(key=lambda kv: (kv[1].get("duracao_s") is None, (kv[1].get("duracao_s") or 0) < MIN_DURACAO_UTIL_S,
+                                 kv[1].get("duracao_s") or 0))
+    ranked = []
+    for mod, lst in by_mod.items():
+        for i, kv in enumerate(lst):
+            # A i-ésima candidata da modalidade vale como se a modalidade já tivesse have + i vídeos
+            ranked.append(((mod is None, have.get(mod, 0) + i, str(mod)), kv))
+    ranked.sort(key=lambda x: x[0])
+    return [kv for _, kv in ranked]
 
 
 def collect_videos(config: Optional[Dict[str, Any]] = None, searcher=None, downloader=None, license_reader=None,
@@ -517,7 +583,7 @@ def collect_videos(config: Optional[Dict[str, Any]] = None, searcher=None, downl
     if do_download:
         max_s = float(cfg.get("max_duracao_min", 20)) * 60
         budget = float(cfg.get("limite_disco_gb", 10.0))
-        for vid, item in download_order(catalog, cfg):
+        for vid, item in download_order(catalog, cfg):  # o que mais falta ao ciclo de treino primeiro
             if stop() or len(downloaded) >= int(cfg.get("max_downloads_por_ciclo", 3)):
                 break
             if item["status"] != "candidato":

@@ -561,7 +561,7 @@ def suggest_modalities(pipeline, videos: List[str], classifier: Optional["Modali
                     from src.utils.strike_clip_manager import extract_strike_subclip, get_clips_dir
                     clip = extract_strike_subclip(video, os.path.join(get_clips_dir(), f"unc_modalidade_{abs(hash(name)) % 10**10}.mp4"),
                                                   target_time_sec=t, window_before_sec=5.0, window_after_sec=5.0,
-                                                  strike_type="MODALIDADE")
+                                                  strike_type="MODALIDADE", freeze_sec=0.0)
                 except Exception:
                     clip = None
             entry = sampler.enqueue_doubt(

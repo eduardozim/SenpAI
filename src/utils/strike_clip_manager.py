@@ -11,7 +11,7 @@ import re
 import cv2
 import tempfile
 import numpy as np
-from typing import Dict, Any, Optional
+from typing import Dict, Any, Optional, Tuple
 
 from src.utils.hardware import ensure_browser_compatible_video
 from src.utils.logger_manager import log_event
@@ -343,16 +343,173 @@ def format_strike_timestamp(seconds: float) -> str:
     return f"{m:02d}:{s:06.3f} ({seconds:.1f}s)"
 
 
+IMPACT_HIGHLIGHT_SEC = 0.2  # janela (±) em que a borda vermelha do impacto fica acesa
+FREEZE_SEC = 1.0            # o quadro do impacto fica congelado por este tempo no corte
+# Versão do desenho dos cortes: cortes de versão anterior são refeitos uma vez (se o vídeo original existir)
+# v2: 1 s congelado no impacto, nome do golpe na moldura e ponto do alvo atingido no oponente
+CLIP_VERSION = 2
+CLIP_MAX_HEIGHT = 720       # altura máxima dos cortes da curadoria (vídeos menores não são aumentados)
+CLIP_CRF = 24              # qualidade H.264 dos cortes (17 = vídeo anotado final; 24 = revisão do golpe)
+STRIKE_NAMES = ("MEN", "KOTE", "DO", "TSUKI")
+
+
+def strike_label(strike_type: Any) -> Optional[str]:
+    """MEN / KOTE / DO / TSUKI a partir do tipo do golpe (aceita 'Men', 'メ MEN', 'kote_...'); None se não for golpe."""
+    t = str(strike_type or "").upper()
+    for ch in ("メ", "コ", "ド", "ツ"):
+        t = t.replace(ch, " ")
+    t = t.strip()
+    for name in STRIKE_NAMES:
+        if t == name or t.startswith(name + " ") or t.startswith(name + "_"):
+            return name
+    return None
+
+
+def _lm_xy(lm: Optional[Dict[str, Any]], *names: str) -> Optional[Tuple[float, float]]:
+    if not lm:
+        return None
+    for n in names:
+        p = lm.get(n)
+        if p and "x" in p and "y" in p:
+            return float(p["x"]), float(p["y"])
+    return None
+
+
+def impact_point_from_pose(strike_type: Any, defender_lm: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+    """
+    Ponto atingido no corpo do oponente, em coordenadas normalizadas (0-1) da imagem, pela pose dele no
+    quadro do impacto: MEN = topo da cabeça, KOTE = pulso, DO = lateral do tronco, TSUKI = garganta.
+    None quando o golpe não é MEN/KOTE/DO/TSUKI ou a pose do oponente não tem os pontos necessários.
+    """
+    name = strike_label(strike_type)
+    if not name or not defender_lm:
+        return None
+    nose = _lm_xy(defender_lm, "NOSE")
+    sh = [p for p in (_lm_xy(defender_lm, "LEFT_SHOULDER"), _lm_xy(defender_lm, "RIGHT_SHOULDER")) if p]
+    hp = [p for p in (_lm_xy(defender_lm, "LEFT_HIP"), _lm_xy(defender_lm, "RIGHT_HIP")) if p]
+    sh_mid = (sum(p[0] for p in sh) / len(sh), sum(p[1] for p in sh) / len(sh)) if sh else None
+    hp_mid = (sum(p[0] for p in hp) / len(hp), sum(p[1] for p in hp) / len(hp)) if hp else None
+    torso = abs(hp_mid[1] - sh_mid[1]) if (sh_mid and hp_mid) else None
+    pt = None
+    if name == "MEN" and nose:
+        pt = (nose[0], nose[1] - 0.35 * (torso or 0.15))
+    elif name == "TSUKI" and nose and sh_mid:
+        pt = (nose[0] + 0.45 * (sh_mid[0] - nose[0]), nose[1] + 0.45 * (sh_mid[1] - nose[1]))
+    elif name == "KOTE":
+        pt = _lm_xy(defender_lm, "RIGHT_WRIST", "LEFT_WRIST")
+    elif name == "DO" and sh_mid and hp_mid:
+        side = _lm_xy(defender_lm, "RIGHT_HIP") or hp_mid
+        side_sh = _lm_xy(defender_lm, "RIGHT_SHOULDER") or sh_mid
+        pt = (side_sh[0] + 0.65 * (side[0] - side_sh[0]), sh_mid[1] + 0.65 * (hp_mid[1] - sh_mid[1]))
+    if not pt or not (0.0 <= pt[0] <= 1.0 and 0.0 <= pt[1] <= 1.0):
+        return None
+    # Raio do círculo proporcional ao corpo do oponente (pessoa pequena no quadro = círculo pequeno)
+    raio = round(0.22 * torso, 4) if torso else None
+    return {"x": round(pt[0], 4), "y": round(pt[1], 4), "raio": raio, "fonte": "alvo_no_oponente"}
+
+
+def _draw_impact_point(frame: np.ndarray, point: Dict[str, Any], label: str, scale: float, bar_h: int) -> None:
+    """Ponto atingido: círculo vermelho com contorno escuro em volta do local, e o nome do golpe ao lado."""
+    h, w = frame.shape[:2]
+    cx, cy = int(float(point["x"]) * w), int(float(point["y"]) * h)
+    cy = max(bar_h + 4, cy)
+    if point.get("raio"):
+        r = int(np.clip(float(point["raio"]) * h, 6, 34 * max(scale, 1.0)))
+    else:
+        r = max(8, int(18 * scale))
+    th = max(2, int(round(r / 7)))
+    cv2.circle(frame, (cx, cy), r, (0, 0, 0), th + 3, cv2.LINE_AA)
+    cv2.circle(frame, (cx, cy), r, (0, 0, 255), th, cv2.LINE_AA)
+    font = cv2.FONT_HERSHEY_SIMPLEX
+    fs = 0.7 * scale
+    (tw, tht), _ = cv2.getTextSize(label, font, fs, th)
+    tx = cx + int(r * 1.3) if cx + int(r * 1.3) + tw < w else cx - int(r * 1.3) - tw
+    ty = max(bar_h + tht + 4, cy - int(r * 0.6))
+    cv2.putText(frame, label, (tx, ty), font, fs, (0, 0, 0), th + 3, cv2.LINE_AA)
+    cv2.putText(frame, label, (tx, ty), font, fs, (255, 255, 255), th, cv2.LINE_AA)
+
+
+def draw_impact_marker(
+    frame: np.ndarray,
+    current_f: int,
+    start_frame: int,
+    end_frame: int,
+    impact_frame: int,
+    fps: float,
+    strike_type: str = "GOLPE",
+    impact_point: Optional[Dict[str, Any]] = None,
+    frozen: bool = False,
+) -> np.ndarray:
+    """
+    Desenha (in-place) a marcação do momento do golpe no quadro do corte:
+      - faixa escura no topo com golpe + timecode da luta (legível sobre logos de transmissão);
+      - linha do tempo do corte com um traço vermelho no impacto e o cursor do quadro atual;
+      - contagem regressiva antes do impacto e borda vermelha + nome do golpe (MEN, KOTE, DO, TSUKI) em volta dele;
+      - círculo no ponto atingido do oponente (impact_point), no impacto e durante a pausa;
+      - frozen=True: quadro da pausa de 1 s no impacto.
+    """
+    h, w = frame.shape[:2]
+    scale = max(0.5, w / 1280.0)
+    font = cv2.FONT_HERSHEY_SIMPLEX
+    bar_h = int(46 * scale)
+    fps = fps or 30.0
+    label = strike_label(strike_type) or "IMPACTO"
+
+    # Faixa superior semitransparente
+    frame[:bar_h] = (frame[:bar_h] * 0.35).astype(frame.dtype)
+    dt = (current_f - impact_frame) / fps
+    is_impact = frozen or abs(dt) <= IMPACT_HIGHLIGHT_SEC
+    if frozen:
+        status, color = f"{label} - pausa de {FREEZE_SEC:.0f}s no impacto", (0, 0, 255)
+    elif is_impact:
+        status, color = label, (0, 0, 255)
+    elif dt < 0:
+        status, color = f"impacto em {-dt:.1f}s", (0, 255, 255)
+    else:
+        status, color = f"+{dt:.1f}s apos impacto", (200, 200, 200)
+    txt = f"SenpAI | {strike_type.upper()} @ {current_f / fps:.2f}s | {status}"
+    cv2.putText(frame, txt, (int(12 * scale), int(30 * scale)), font, 0.6 * scale, color,
+                max(1, int(2 * scale)), cv2.LINE_AA)
+
+    # Linha do tempo do corte (metade direita da faixa)
+    total = max(1, end_frame - start_frame)
+    x0, x1 = int(w * 0.62), w - int(14 * scale)
+    y = bar_h // 2
+    cv2.line(frame, (x0, y), (x1, y), (120, 120, 120), max(2, int(4 * scale)), cv2.LINE_AA)
+    if start_frame <= impact_frame <= end_frame:
+        xi = x0 + int((impact_frame - start_frame) / total * (x1 - x0))
+        cv2.line(frame, (xi, y - int(13 * scale)), (xi, y + int(13 * scale)), (0, 0, 255),
+                 max(2, int(4 * scale)), cv2.LINE_AA)
+    xc = x0 + int((current_f - start_frame) / total * (x1 - x0))
+    cv2.circle(frame, (xc, y), max(4, int(7 * scale)), (255, 255, 255), -1, cv2.LINE_AA)
+
+    # Destaque do impacto: borda vermelha grossa + nome do golpe no centro + círculo no ponto atingido
+    if is_impact:
+        th = max(6, int(12 * scale))
+        cv2.rectangle(frame, (th // 2, bar_h + th // 2), (w - th // 2, h - th // 2), (0, 0, 255), th)
+        if impact_point:
+            _draw_impact_point(frame, impact_point, label, scale, bar_h)
+        fs = 1.6 * scale
+        (tw, tht), _ = cv2.getTextSize(label, font, fs, max(2, int(4 * scale)))
+        org = ((w - tw) // 2, bar_h + tht + int(24 * scale))
+        cv2.putText(frame, label, org, font, fs, (0, 0, 0), max(4, int(9 * scale)), cv2.LINE_AA)
+        cv2.putText(frame, label, org, font, fs, (0, 0, 255), max(2, int(4 * scale)), cv2.LINE_AA)
+    return frame
+
+
 def extract_strike_subclip(
     video_path: str,
     output_path: str,
     target_time_sec: float = 0.0,
     window_before_sec: float = 2.0,
     window_after_sec: float = 2.5,
-    strike_type: str = "GOLPE"
+    strike_type: str = "GOLPE",
+    impact_point: Optional[Dict[str, Any]] = None,
+    freeze_sec: float = FREEZE_SEC,
 ) -> Optional[str]:
     """
-    Extrai o corte real do vídeo da luta em torno do timestamp do golpe.
+    Extrai o corte real do vídeo da luta em torno do timestamp do golpe. O quadro do impacto fica
+    congelado por `freeze_sec` (com o nome do golpe e o círculo no ponto atingido, se `impact_point`).
     """
     if not os.path.isfile(video_path):
         return None
@@ -375,6 +532,7 @@ def extract_strike_subclip(
     end_frame = min(total_frames, int((target_time_sec + window_after_sec) * fps))
     if end_frame <= start_frame:
         end_frame = min(total_frames, start_frame + int(4.5 * fps))
+    impact_frame = int(round(target_time_sec * fps))
 
     os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
     fourcc = cv2.VideoWriter.fourcc(*'mp4v')
@@ -387,27 +545,24 @@ def extract_strike_subclip(
         ret, frame = cap.read()
         if not ret:
             break
-
-        # Inserir banner discreto com identificação do golpe e timecode da luta original
-        overlay_txt = f"SenpAI - {strike_type.upper()} ({current_f/fps:.2f}s)"
-        cv2.putText(
-            frame,
-            overlay_txt,
-            (16, 32),
-            cv2.FONT_HERSHEY_SIMPLEX,
-            0.65,
-            (0, 255, 255),
-            2,
-            cv2.LINE_AA
-        )
+        raw = frame.copy() if current_f == impact_frame and freeze_sec > 0 else None
+        draw_impact_marker(frame, current_f, start_frame, end_frame, impact_frame, fps, strike_type,
+                           impact_point=impact_point)
         out.write(frame)
+        if raw is not None:
+            # Pausa no impacto: o mesmo quadro repetido por freeze_sec
+            frozen = draw_impact_marker(raw, current_f, start_frame, end_frame, impact_frame, fps, strike_type,
+                                        impact_point=impact_point, frozen=True)
+            for _ in range(max(1, int(round(freeze_sec * fps)))):
+                out.write(frozen)
         current_f += 1
 
     cap.release()
     out.release()
 
     try:
-        ensure_browser_compatible_video(output_path)
+        # 720p e CRF 24: nítido para revisar o golpe e ~8x menor que 1080p a CRF 17 (pesa menos na exportação)
+        ensure_browser_compatible_video(output_path, max_height=CLIP_MAX_HEIGHT, crf=CLIP_CRF)
     except Exception:
         pass
 
@@ -429,6 +584,16 @@ def get_or_create_strike_clip(
     os.makedirs(output_dir, exist_ok=True)
     item_id = str(item.get("id", "strike_uncertain"))
     expected_file = os.path.join(output_dir, f"{item_id}_corte.mp4")
+    strike_data = item.get("strike_data") or {}
+
+    # Corte de versão anterior (sem a pausa no impacto e sem o nome do golpe): refaz uma vez, se o vídeo
+    # original da luta existir; sem ele, continua usando o corte antigo
+    clip_version = int(item.get("clip_versao") or strike_data.get("clip_versao") or 1)
+    is_strike_clip = item.get("tipo_duvida") != "modalidade"   # o corte de modalidade não é de um golpe
+    if not force_recreate and is_strike_clip and clip_version < CLIP_VERSION:
+        src_check = find_source_video(str(item.get("video_source", "")).strip())
+        if src_check and os.path.isfile(src_check):
+            force_recreate = True
 
     # 1. Se não for recriação forçada, verificar se o clipe já existe em disco
     if not force_recreate:
@@ -476,11 +641,16 @@ def get_or_create_strike_clip(
         source_file,
         expected_file,
         target_time_sec=target_time,
-        strike_type=strike_t
+        strike_type=strike_t,
+        impact_point=strike_data.get("impact_point"),
     )
     if extracted:
         norm_ext = extracted.replace("\\", "/")
+        old_clip = item.get("clip_path")
+        if old_clip and os.path.abspath(str(old_clip)) != os.path.abspath(norm_ext) and os.path.isfile(str(old_clip)):
+            delete_strike_clip(str(old_clip))   # corte da versão anterior com outro nome de arquivo
         item["clip_path"] = norm_ext
+        item["clip_versao"] = CLIP_VERSION
         log_event("INFO", f"Corte real do golpe extraído da luta com sucesso: {norm_ext} (Fonte: {source_file}, t={target_time:.2f}s)", "strike_clip_manager")
         return norm_ext
 
@@ -499,7 +669,7 @@ def delete_strike_clip(clip_path: Optional[str]) -> bool:
     candidates = [clip_path]
     base_name = get_cross_platform_basename(clip_path)
     if base_name:
-        candidates.append(os.path.join(DEFAULT_CLIPS_DIR, base_name))
+        candidates.append(os.path.join(get_clips_dir(), base_name))   # sandbox em modo de teste
 
     for path in candidates:
         try:

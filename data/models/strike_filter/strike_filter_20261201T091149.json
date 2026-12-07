@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "tipo": "regressao_logistica_l2",
+  "trained_at": "2026-12-01T09:11:49",
+  "features": [
+    "pulso_dir_vel_pico",
+    "pulso_esq_vel_pico",
+    "pulsos_sincronia",
+    "desaceleracao_impacto",
+    "elevacao_maxima",
+    "amplitude_corte",
+    "maai",
+    "aproximacao",
+    "avanco_quadril",
+    "fumikomi_tornozelo",
+    "oponente_vel_pulso",
+    "visibilidade_pulsos",
+    "frames_sem_pose",
+    "shinai_vel_ponta",
+    "shinai_detectado",
+    "zanshin_deslocamento"
+  ],
+  "encoder": null,
+  "variantes_validadas": {
+    "sem_encoder": 0.1006
+  },
+  "params": {
+    "mean": [
+      47.77798238751328,
+      46.82704357331721,
+      0.7453673487886414,
+      0.36517566733489726,
+      -0.5941805581628234,
+      0.4264287725284861,
+      2.2621734188001557,
+      -0.29862210544593376,
+      8.760338582791693,
+      47.833268481017996,
+      21.478209604348873,
+      0.6901635099159674,
+      0.013179723502304149,
+      48.328737929970586,
+      0.9867895545314899,
+      0.7575281249958999
+    ],
+    "std": [
+      52.851032799641104,
+      56.08795028819819,
+      0.21937135602946056,
+      0.3825396609882621,
+      0.4023260062973195,
+      0.6737346412057587,
+      1.9109919412121343,
+      4.767740939058292,
+      13.396053598856351,
+      58.67123241399556,
+      40.59713631577155,
+      0.11787181993576121,
+      0.06726643780935677,
+      35.01433594317366,
+      0.06726777779032575,
+      1.1068112902085043
+    ],
+    "weights": [
+      1.659379473804306,
+      -2.0641503661049336,
+      0.27446833113062263,
+      0.12610784082253143,
+      0.7840760303218761,
+      0.08550162732253737,
+      0.9718335927382412,
+      -0.5660776003467141,
+      -1.7632560683994747,
+      0.5187196896003675,
+      0.4654352974081361,
+      -0.24145085218573917,
+      0.3678801500723555,
+      0.29972468636376237,
+      -0.24312000990818997,
+      0.08847508990887498
+    ],
+    "bias": -0.7772577169077092
+  },
+  "threshold": 0.4885,
+  "l2": 1.0,
+  "dados": {
+    "candidatos": 1050,
+    "positivos": 28,
+    "negativos": 1022,
+    "videos": [
+      "internet_02h8igC7sPo.mp4",
+      "internet_2mUArQWvHt0.mp4",
+      "internet_3mUlr8grsic.mp4",
+      "internet_9_CpN07qgpk.mp4",
+      "internet_EJA5i76mG0s.mp4",
+      "internet_IAGbFZo_X2g.mp4",
+      "internet_KpjWDUp-5yc.mp4",
+      "internet_PQEUJf2l6sc.mp4",
+      "internet_Xr7ADDcnkOk.mp4",
+      "internet_ZUcw6ugd4wU.mp4",
+      "internet_kvvU8l9r0Rs.mp4",
+      "internet_m1DmeDCq1pk.mp4",
+      "internet_nA3nv5GpkcU.mp4",
+      "internet_nNT_VAEgZ2k.mp4",
+      "internet_ptKlU1qV5jU.mp4",
+      "internet_t9g--2djqL4.mp4",
+      "internet_wIj7dnD_eyU.mp4",
+      "internet_xWwnza7khAE.mp4"
+    ]
+  },
+  "validacao_por_video": {
+    "sem_filtro": {
+      "precisao": 0.0267,
+      "recall": 1.0,
+      "f1": 0.0519
+    },
+    "com_filtro": {
+      "precisao": 0.0548,
+      "recall": 0.6071,
+      "f1": 0.1006
+    }
+  }
+}

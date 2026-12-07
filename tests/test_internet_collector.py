@@ -327,15 +327,45 @@ class _FakeLLM:
 
 
 class TestDownloadOrder(unittest.TestCase):
-    def test_fights_first_then_least_downloaded_modality(self):
+    def test_legacy_fights_first(self):
         catalog = {
             "a": {"status": "candidato", "modalidade_titulo": "kirikaeshi"},
             "b": {"status": "candidato", "modalidade_titulo": "suburi"},
             "c": {"status": "candidato", "modalidade_titulo": "luta"},
-            "d": {"status": "baixado", "modalidade_titulo": "kirikaeshi"},
         }
-        self.assertEqual([k for k, _ in ic.download_order(catalog, {})][:3], ["c", "b", "a"])
-        self.assertEqual([k for k, _ in ic.download_order(catalog, {"prioridade_luta": False})][0], "b")  # sem prioridade: menos baixados
+        order = [k for k, _ in ic.download_order(catalog, {"prioridade_luta": True}, have={"kirikaeshi": 1})]
+        self.assertEqual(order, ["c", "b", "a"])
+
+    def test_default_downloads_what_the_cycle_lacks(self):
+        """Com 20 lutas e 1 kihon, as modalidades sem vídeo vêm antes, revezando; lutas só no fim."""
+        catalog = {f"l{i}": {"status": "candidato", "modalidade_titulo": "luta"} for i in range(3)}
+        catalog.update({f"k{i}": {"status": "candidato", "modalidade_titulo": "kirikaeshi", "duracao_s": [300, 120, 30][i]}
+                        for i in range(3)})
+        catalog.update({f"s{i}": {"status": "candidato", "modalidade_titulo": "suburi"} for i in range(2)})
+        catalog["h"] = {"status": "candidato", "modalidade_titulo": "kihon"}
+        catalog["x"] = {"status": "candidato", "modalidade_titulo": None}
+        order = [k for k, _ in ic.download_order(catalog, {}, have={"luta": 20, "kihon": 1})]
+        self.assertEqual(set(order[:2]), {"k1", "s0"}, "As duas modalidades sem vídeo primeiro; o kirikaeshi mais curto com 1 min ou mais")
+        self.assertEqual(set(order[2:5]), {"k0", "s1", "h"}, "Depois o rodízio, com o kihon que já tinha 1")
+        self.assertTrue(all(k.startswith("l") for k in order[-4:-1]), "Lutas por último: já há 20")
+        self.assertEqual(order[-1], "x", "Sem modalidade reconhecida fica no fim")
+
+    def test_shiai_geiko_counts_as_fight(self):
+        catalog = {"g": {"status": "candidato", "modalidade_titulo": "shiai_geiko"},
+                   "k": {"status": "candidato", "modalidade_titulo": "kirikaeshi"}}
+        self.assertEqual([k for k, _ in ic.download_order(catalog, {}, have={"luta": 5})], ["k", "g"])
+
+    def test_counts_include_downloaded_not_yet_in_bank(self):
+        catalog = {"a": {"status": "baixado", "modalidade_titulo": "suburi", "arquivo": "internet_a.mp4"},
+                   "b": {"status": "candidato", "modalidade_titulo": "suburi"},
+                   "c": {"status": "candidato", "modalidade_titulo": "ashi_sabaki"}}
+        with mock.patch("src.engine.label_bank.LabelBank.modality_labels",
+                        return_value=[{"video_name": "luta1.mp4", "value": "shiai"},
+                                      {"video_name": "internet_a.mp4", "value": "suburi"}]):
+            self.assertEqual(ic.modality_video_counts(catalog), {"luta": 1, "suburi": 1})
+            needs = ic.collection_needs(catalog)
+        self.assertEqual(needs[0], {"modalidade": "ashi_sabaki", "videos": 0, "meta": 3, "candidatos": 1})
+        self.assertEqual([r["modalidade"] for r in needs], ["ashi_sabaki", "luta", "suburi"])
 
 
 class TestTextCollection(_Base):

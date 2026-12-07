@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "modelo": "data\\models\\pose_encoder\\pose_encoder_20261201T094356.pt",
+  "treinado_em": "20261201T094356",
+  "embed_dim": 32,
+  "janela": 32,
+  "frame_dim": 33,
+  "epocas": 15,
+  "perda_por_epoca": [
+    4.5555,
+    3.3373,
+    3.0765,
+    2.9663,
+    2.9003,
+    2.8647,
+    2.8293,
+    2.8036,
+    2.7816,
+    2.7718,
+    2.7582,
+    2.7476,
+    2.7372,
+    2.7307,
+    2.7151
+  ],
+  "janelas": {
+    "treino": 47920,
+    "validacao": 12080
+  },
+  "videos_validacao": [
+    "internet_60BA3B4siw4.mp4",
+    "internet_FXhj4x74MHs.mp4",
+    "internet_HQRQHRMRvnI.mp4",
+    "internet_KpjWDUp-5yc.mp4",
+    "internet_PQEUJf2l6sc.mp4",
+    "internet_RHZ0LENRm0U.mp4",
+    "internet_cx9PvA0eg9A.mp4",
+    "internet_t9g--2djqL4.mp4",
+    "internet_xWwnza7khAE.mp4",
+    "upload_1794538534_Elzami Miwa Onaka (Santa Catarina) x Cristiane Lie Toida (Seibukan).mp4"
+  ],
+  "reconhecimento_do_par": {
+    "antes_do_treino": 0.2863,
+    "depois_do_treino": 0.9916
+  }
+}

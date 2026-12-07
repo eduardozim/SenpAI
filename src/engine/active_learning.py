@@ -34,6 +34,81 @@ DOUBT_LABELS = {
 MAX_QUEUE_ITEMS = 100
 
 
+def _clips_path(*parts: str) -> str:
+    """Pasta dos cortes da curadoria (ou um arquivo nela). Em modo de teste é a sandbox, nunca data/."""
+    from src.utils.strike_clip_manager import get_clips_dir
+    return os.path.join(get_clips_dir(), *parts)
+
+
+def _clip_refs(queue: List[Dict[str, Any]]) -> set:
+    """Nomes dos arquivos de corte que algum item da fila (de qualquer status) usa."""
+    from src.utils.strike_clip_manager import get_cross_platform_basename
+    refs = set()
+    for it in queue:
+        if isinstance(it, dict):
+            for c in (it.get("clip_path"), (it.get("strike_data") or {}).get("clip_path")):
+                if c:
+                    refs.add(get_cross_platform_basename(c).lower())
+    return refs
+
+
+def discard_unused_clip(clip_path: Optional[str]) -> bool:
+    """Apaga um corte recém-gravado que a fila não aceitou. Só mexe em arquivos da pasta de cortes da curadoria."""
+    if not clip_path:
+        return False
+    try:
+        from src.utils.strike_clip_manager import get_clips_dir
+        path = os.path.abspath(clip_path)
+        clips_dir = os.path.abspath(get_clips_dir())
+        if os.path.dirname(path) != clips_dir or not os.path.isfile(path):
+            return False
+        os.remove(path)
+        return True
+    except Exception as e:
+        log_event("WARNING", f"Corte não aceito pela fila não pôde ser apagado ({clip_path}): {e}", "active_learning")
+        return False
+
+
+def orphan_clips(queue_file: Optional[str] = None, min_age_sec: float = 600.0) -> List[str]:
+    """
+    Cortes da pasta da curadoria que nenhum item da fila usa (dúvida já resolvida, recusada ou fila limpa).
+    Os gravados há menos de `min_age_sec` ficam de fora: podem ser de uma análise que ainda vai enfileirá-los.
+    """
+    from src.utils.strike_clip_manager import get_clips_dir
+    clips_dir = get_clips_dir()
+    if not os.path.isdir(clips_dir):
+        return []
+    qf = queue_file or get_safe_data_path("data/active_learning_queue.json", 'test_active_learning_queue.json')
+    try:
+        with open(qf, "r", encoding="utf-8") as f:
+            queue = json.load(f)
+    except Exception:
+        return []   # sem conseguir ler a fila, nada é considerado órfão
+    refs = _clip_refs(queue if isinstance(queue, list) else [])
+    now = time.time()
+    out = []
+    for name in sorted(os.listdir(clips_dir)):
+        p = os.path.join(clips_dir, name)
+        if (name.lower().endswith((".mp4", ".avi", ".mov", ".webm")) and os.path.isfile(p)
+                and name.lower() not in refs and now - os.path.getmtime(p) >= min_age_sec):
+            out.append(p)
+    return out
+
+
+def remove_orphan_clips(queue_file: Optional[str] = None, min_age_sec: float = 600.0) -> Dict[str, Any]:
+    """Apaga os cortes órfãos e diz quantos e quanto espaço liberou."""
+    removed, freed = 0, 0
+    for p in orphan_clips(queue_file, min_age_sec):
+        try:
+            size = os.path.getsize(p)
+            os.remove(p)
+            removed += 1
+            freed += size
+        except Exception:
+            pass
+    return {"apagados": removed, "bytes": freed}
+
+
 class UncertaintySampler:
     """
     Gerencia a fila de lances prioritários para rotulagem humana (Active Learning),
@@ -87,6 +162,7 @@ class UncertaintySampler:
         Se o lance for incerto, enriquece com diagnóstico do LLM e enfileira para curadoria ativa.
         """
         if not self.is_uncertain(confidence):
+            discard_unused_clip(clip_path)   # o corte foi gravado antes de a fila decidir: não fica órfão
             return None
 
         uncertainty_score = self.calculate_uncertainty(confidence)
@@ -194,6 +270,9 @@ class UncertaintySampler:
                 if (it.get("status") == "pending_curation" and it.get("tipo_duvida", "pontuacao") == doubt_type
                         and get_cross_platform_basename(it.get("video_source") or "") == src_base
                         and it.get("tempo_golpe_s") is not None and abs(float(it["tempo_golpe_s"]) - float(strike_time)) < 1.0):
+                    # Mesma dúvida já pendente (ex.: a luta analisada de novo): o corte novo não tem dono
+                    if clip_path and clip_path != it.get("clip_path"):
+                        discard_unused_clip(clip_path)
                     return None
 
         priority = round(max(0.0, min(1.0, float(uncertainty))) * max(0.0, min(1.0, float(impact))), 4)
@@ -269,7 +348,7 @@ class UncertaintySampler:
                     c_p = it.get("clip_path")
                     if c_p and not os.path.isfile(c_p):
                         c_base = get_cross_platform_basename(c_p)
-                        cand = os.path.join("data", "active_learning_clips", c_base)
+                        cand = _clips_path(c_base)
                         if os.path.isfile(cand):
                             it["clip_path"] = cand.replace("\\", "/")
                     v_s = it.get("video_source")
@@ -298,14 +377,17 @@ class UncertaintySampler:
         """Garante que o item possua um clipe de demonstração gerado/recortado em disco."""
         try:
             from src.utils.strike_clip_manager import get_or_create_strike_clip
+            before = (item.get("clip_path"), item.get("clip_versao"))
             clip_path = get_or_create_strike_clip(item)
-            if clip_path and item.get("clip_path") != clip_path:
+            # Grava o caminho e a versão do corte (a versão evita refazer o corte a cada abertura da tela)
+            if clip_path and before != (clip_path, item.get("clip_versao")):
                 item["clip_path"] = clip_path
-                # Atualizar na persistência
                 queue = self.get_queue()
                 for it in queue:
                     if it.get("id") == item.get("id"):
                         it["clip_path"] = clip_path
+                        if item.get("clip_versao"):
+                            it["clip_versao"] = item["clip_versao"]
                         break
                 with open(self.queue_file, "w", encoding="utf-8") as f:
                     json.dump(queue, f, ensure_ascii=False, indent=2)
@@ -365,7 +447,7 @@ class UncertaintySampler:
                 from src.utils.strike_clip_manager import delete_strike_clip
                 if clip_to_delete:
                     delete_strike_clip(clip_to_delete)
-                cand_file = os.path.join("data", "active_learning_clips", f"{item_id}_corte.mp4")
+                cand_file = _clips_path(f"{item_id}_corte.mp4")
                 if os.path.isfile(cand_file):
                     delete_strike_clip(cand_file)
             except Exception as e:
@@ -448,7 +530,7 @@ class UncertaintySampler:
                         except Exception:
                             pass
                     if it_id:
-                        cand = os.path.join("data", "active_learning_clips", f"{it_id}_corte.mp4")
+                        cand = _clips_path(f"{it_id}_corte.mp4")
                         if os.path.isfile(cand):
                             try:
                                 delete_strike_clip(cand)
@@ -492,7 +574,7 @@ class UncertaintySampler:
 
         # Varredura em data/active_learning_clips para evitar arquivos órfãos
         if delete_clips:
-            clips_dir = os.path.join("data", "active_learning_clips")
+            clips_dir = _clips_path()   # sandbox em modo de teste: nunca a pasta real
             if os.path.isdir(clips_dir):
                 try:
                     for f_name in os.listdir(clips_dir):
