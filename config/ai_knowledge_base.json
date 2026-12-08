@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "last_updated": "2026-11-18T15:38:27.879498",
-  "total_web_sources_indexed": 86,
+  "total_web_sources_indexed": 101,
   "sources": {
     "web_56fb606d0c97": {
       "title": "kendo no ippon - Japan Culture Navi",
@@ -1368,6 +1368,242 @@
       ],
       "summary": "Debana-men and debana-kote are most commonly used kendo techniques.",
       "coletado_em": "2026-12-03T12:01:58",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_edfd9924af6b": {
+      "title": "Nihon Kendo Kata",
+      "type": "web_article",
+      "url": "http://depts.washington.edu/ombkendo/kata.html",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “Nihon Kendo Kata Special Kendo Kata > NIHON KENDO KATA From Rod Omoto Sensei, Tacoma, WA June, 1999 Secrets and short cuts are hidden in this chart.”",
+        "Conteúdo: “Most of the foot work in present day Kendo is stamping, jumping, kicking, etc., but the movements in Kata are Suri-ashi.”"
+      ],
+      "summary": "Nihon Kendo Kata Special Kendo Kata > NIHON KENDO KATA From Rod Omoto Sensei, Tacoma, WA June, 1999 Secrets and short cuts are hidden in this chart.",
+      "coletado_em": "2026-12-07T11:06:19",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_33678c266607": {
+      "title": "Shinsa – kendoinfo.net",
+      "type": "web_article",
+      "url": "https://kendoinfo.wordpress.com/category/shinsa/",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "zanshin, conteudo",
+      "key_rules": [
+        "Zanshin: “Of course this is simplistic and there are other elements such as kihaku and zanshin that impact performance, but by and large if you get these basics right, you will get at least to 4th dan without too many problems.”",
+        "Zanshin: “If you can make your opponent move first and take debana waza, you should impress the panel. • Zanshin – show good zanshin, do not showboat.”",
+        "Conteúdo: “Posts Comments Archive for the ‘Shinsa’ Category Seme in grading examinations Posted in Keiko , Seme , Shinsa , tagged Grading , Seme , Shinsa , Waza on July 22, 2009| Leave a Comment » Freshly inspired by Chiba-sensei’s”",
+        "Conteúdo: “Read Full Post » Getting it right Posted in Kendo footwork , Kendo Training , Shinsa , tagged Grading , Men attack on May 27, 2009| 1 Comment » Men Drill Since my last post, several people have made the point that it is ”"
+      ],
+      "summary": "Posts Comments Archive for the ‘Shinsa’ Category Seme in grading examinations Posted in Keiko , Seme , Shinsa , tagged Grading , Seme , Shinsa , Waza on July 22, 2009| Leave a Comment » Freshly inspired by Chiba-sensei’s thoughts on seme, I taught at a pre-grading seminar over the weekend.",
+      "coletado_em": "2026-12-07T11:06:29",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_44146cffd36a": {
+      "title": "剣道の反則一覧｜場外・竹刀を落とす・つば競り合い",
+      "type": "web_article",
+      "url": "https://bushizo.com/blogs/oyakutdachi/kendo-fouls-list?srsltid=AY6E960BrrbzeOgpl8_e0Ga-JO0G6nigqM9xf5J5aEa1f5meD_redKCo",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “この記事では、全日本剣道連盟の剣道試合・審判規則と細則をもとに、反則の種類と罰則、場外の定義、竹刀を落としたとき、つば競り合いでの注意点を一覧で解説します。”",
+        "Conteúdo: “場外の反則と定義 剣道試合・審判細則では、次の場合を「場外」としています。”"
+      ],
+      "summary": "この記事では、全日本剣道連盟の剣道試合・審判規則と細則をもとに、反則の種類と罰則、場外の定義、竹刀を落としたとき、つば競り合いでの注意点を一覧で解説します。",
+      "coletado_em": "2026-12-07T11:22:36",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_3301f6e07b08": {
+      "title": "残心とは｜剣道で一本になるための意味ととり方",
+      "type": "web_article",
+      "url": "https://bushizo.com/blogs/oyakutdachi/kendo-zanshin-meaning?srsltid=AY6E960pX-Mp5UJ0bjRubidbPI182pI-7J7VBhbYJmymTeX1GvF5dtEJ",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “剣道では、全日本剣道連盟の剣道試合・審判規則で、有効打突の条件の一つに「残心あるもの」と明記されており、打突が当たっていても残心がなければ一本にならないことがあります。”",
+        "Conteúdo: “全日本剣道連盟の剣道試合・審判規則第12条では、有効打突は「充実した気勢、適正な姿勢をもって、竹刀の打突部で打突部位を刃筋正しく打突し、残心あるもの」とされています。”"
+      ],
+      "summary": "剣道では、全日本剣道連盟の剣道試合・審判規則で、有効打突の条件の一つに「残心あるもの」と明記されており、打突が当たっていても残心がなければ一本にならないことがあります。",
+      "coletado_em": "2026-12-07T11:22:40",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_543c7583dcf2": {
+      "title": "教士先生が教える気剣体一致とは？",
+      "type": "web_article",
+      "url": "https://ameblo.jp/inazawabudoukan/entry-12978604637.html",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “お稽古メモ 剣道指導の心構え 剣道は、竹刀による「心気力一致」を目指し、自己を創造していく道である。”",
+        "Conteúdo: “最後の竹刀と心身の一体化を図る というところ 子供たちに教えるときは 私は 足の踏み込みと 打突と 発声が 一致するように心がけましょう と説明していますが しかし それだけでは理解する初歩として 入口は いいかもしれませんが 詳しく掘り下げると 本物の一体化にはならないのですよね 昨日の教士先生との稽古では このことを教えてくださいました 「腰に身体の全てをのせる」 「竹刀の振りを身体と合わせる」 「左の重要性」 こうして 明文化する”"
+      ],
+      "summary": "お稽古メモ 剣道指導の心構え 剣道は、竹刀による「心気力一致」を目指し、自己を創造していく道である。",
+      "coletado_em": "2026-12-07T11:22:46",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_875fe8b350dd": {
+      "title": "気剣体の一致（きけんたいのいっち）とは - girls剣道.com",
+      "type": "web_article",
+      "url": "https://girls-kendo.com/kikentai",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “【剣道用語】 剣道マメ・タコ 剣道で出来た手のマメのケア方法 剣道の基本 気剣体の一致（きけんたいのいっち）とは 剣道の稽古と技 応じ技（おうじわざ）とは？”",
+        "Conteúdo: “気剣体の一致とは心と剣（竹刀）の動き、そして身体の動きが全て一致していて初めて有効な打突となることを示す言葉です。”"
+      ],
+      "summary": "【剣道用語】 剣道マメ・タコ 剣道で出来た手のマメのケア方法 剣道の基本 気剣体の一致（きけんたいのいっち）とは 剣道の稽古と技 応じ技（おうじわざ）とは？",
+      "coletado_em": "2026-12-07T11:22:50",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_7157ebb6b7a0": {
+      "title": "新型コロナウイルス感染症が収束するまでの暫定的な試合審判 ...",
+      "type": "official_manual",
+      "url": "https://www.kendo.or.jp/information/20230401/",
+      "authority": "AJKF Referee Handbook",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “これを改めて、構え合って攻め合う試合展開へ移行する。”",
+        "Conteúdo: “剣道の試合にとって「勝負」の要素は大事であるが、姑息な勝負の仕方を是正し、反則ギリギリの勝負ではなく真っ向から勝負をする態度を養う。”"
+      ],
+      "summary": "これを改めて、構え合って攻め合う試合展開へ移行する。",
+      "coletado_em": "2026-12-07T11:38:57",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_a44f687462c2": {
+      "title": "剣道のルールは曖昧な部分がいっぱい【反則編】",
+      "type": "web_article",
+      "url": "https://www.kendoubu.com/category8/entry14.html",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “＞＞弱小剣道部が強くなった秘密 一本の基準が分かった人方はクイズに挑戦 ＞＞審判クイズに進む ＞＞剣道のルールに戻る こちらもよく読まれているページです 剣道のルールは曖昧【一本編】 剣道の試合は有効打突（一本になる技）を競うものです。”",
+        "Conteúdo: “剣道のルールは曖昧【一本編】 剣道のルールは曖昧【反則編】 場外などの反則【一発アウト】 場外などの反則【通常反則】 剣道の試合【所作・礼式】 審判は服装にも規則がある！”"
+      ],
+      "summary": "＞＞弱小剣道部が強くなった秘密 一本の基準が分かった人方はクイズに挑戦 ＞＞審判クイズに進む ＞＞剣道のルールに戻る こちらもよく読まれているページです 剣道のルールは曖昧【一本編】 剣道の試合は有効打突（一本になる技）を競うものです。",
+      "coletado_em": "2026-12-07T11:39:00",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_5bbe873ff729": {
+      "title": "https://kendojinko.com/cgi-bin/bbs/patio.cgi?mode=...",
+      "type": "web_article",
+      "url": "https://kendojinko.com/cgi-bin/bbs/patio.cgi?mode=past&no=453",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “今の中学校には、剣道部がなく、稽古は私の仕事のスケジュールと合わせながら市民体育館の武道場で調整しています。”",
+        "Conteúdo: “＞今の中学校には、剣道部がなく、稽古は私の仕事のスケジュールと合わせながら市民体育館の武道場で調整しています。”"
+      ],
+      "summary": "今の中学校には、剣道部がなく、稽古は私の仕事のスケジュールと合わせながら市民体育館の武道場で調整しています。",
+      "coletado_em": "2026-12-07T11:55:44",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_e534b83e14e4": {
+      "title": "昇段審査 カテゴリーの記事一覧 - GEN-DO｜考えて、動く。",
+      "type": "web_article",
+      "url": "https://gen-do.jp/archive/category/%E6%98%87%E6%AE%B5%E5%AF%A9%E6%9F%BB?orderBy=popular",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “TOP 用語一覧 基本 心構え 剣道具 昇段審査 試合観戦 剣道形 稽古記録 その他 トップ > 昇段審査 昇段審査 新着順 人気順 2026 - 04 - 01 剣道における「しかけていく技」とは｜しかけ技の意味・種類・本質をわかりやすく解説 昇段審査 基本 しかけ技とは、相手の動きや構えの変化を捉えて先に仕掛ける技の総称です。”",
+        "Conteúdo: “# 剣道 # 剣道 基本 # 剣道 初心者 # 日本剣道形 # スポーツ 2025 - 10 - 31 剣道における「有効打突」とは｜有効打突の条件・要素・審査対策までわかりやすく解説 昇段審査 心構え 有効打突とは何か。”"
+      ],
+      "summary": "TOP 用語一覧 基本 心構え 剣道具 昇段審査 試合観戦 剣道形 稽古記録 その他 トップ > 昇段審査 昇段審査 新着順 人気順 2026 - 04 - 01 剣道における「しかけていく技」とは｜しかけ技の意味・種類・本質をわかりやすく解説 昇段審査 基本 しかけ技とは、相手の動きや構えの変化を捉えて先に仕掛ける技の総称です。",
+      "coletado_em": "2026-12-07T11:55:46",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_a326ec37b52b": {
+      "title": "木刀による剣道基本技稽古法のポイント（コツ）を解説",
+      "type": "web_article",
+      "url": "https://kendobeginner.com/basic-skills-by-bokuto/",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “木刀による剣道基本技稽古法のポイント（コツ）を解説 | 剣道初心者のための、初段への近道 コンテンツへスキップ 竹刀の持ち方、構え、足さばきなど超基本や日本剣道形 剣道初心者のための、初段への近道 剣道初段合格 剣道１級審査合格 剣道の基本総点検 日本剣道形 剣道初心者あるある 防具や竹刀の選び方 剣道初段合格 剣道１級審査合格 剣道の基本総点検 日本剣道形 剣道初心者あるある 防具や竹刀の選び方 スポンサーリンク 防具や竹刀など剣道用”",
+        "Conteúdo: “覚え方は語呂合わせで 昇級審査は級によって範囲が変わる 礼法から構えの動作は日本剣道形と同じ 足さばきはいつもすり足で、つま先が上がらないように注意 1本目 面、小手、胴、突きの一本打ち 面(めん)打ち 小手(こて)打ち 胴(どう)打ち 突き（つき） 2本目 小手、面の二段打ち 3本目 払い面 4本目 面、引き胴 5本目 面抜き胴 6本目 小手すりあげ面 7本目 出ばな小手 8本目 面返し胴 9本目 胴打ち落とし面 蹲踞（そんきょ）→礼”"
+      ],
+      "summary": "木刀による剣道基本技稽古法のポイント（コツ）を解説 | 剣道初心者のための、初段への近道 コンテンツへスキップ 竹刀の持ち方、構え、足さばきなど超基本や日本剣道形 剣道初心者のための、初段への近道 剣道初段合格 剣道１級審査合格 剣道の基本総点検 日本剣道形 剣道初心者あるある 防具や竹刀の選び方 剣道初段合格 剣道１級審査合格 剣道の基本総点検 日本剣道形 剣道初心者あるある 防具や竹刀の選び方 スポンサーリンク 防具や竹刀など剣道用品は職人さんのいる専門店で選ぶのが安心です。",
+      "coletado_em": "2026-12-07T11:59:57",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_4f4ddcfc76cf": {
+      "title": "Yūkō-datotsu: What Makes a Valid Kendo Strike - TokyoWaltz",
+      "type": "web_article",
+      "url": "https://tokyowaltz.com/wiki/yuko-datotsu/",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "zanshin, datotsu_bui, conteudo",
+      "key_rules": [
+        "Zanshin: “The AJKF and FIK definition requires more than contact: the competitor must show full energetic commitment and proper posture, strike or thrust a recognised target with the permitted part of the Shinai in correct blade a”",
+        "Zanshin: “In this article Overview Name and scope Official definition Kisei and proper posture Datotsu-bu and datotsu-bui Recognised targets Hasuji and quality of contact Zanshin How referees award ippon Training and competition H”",
+        "Alvos válidos (datotsu-bui): “In this article Overview Name and scope Official definition Kisei and proper posture Datotsu-bu and datotsu-bui Recognised targets Hasuji and quality of contact Zanshin How referees award ippon Training and competition H”",
+        "Alvos válidos (datotsu-bui): “Datotsu-bu and datotsu-bui Datotsu-bu is the authorised striking portion of the shinai: the blade side opposite the cord, centred on the monouchi.”",
+        "Conteúdo: “Huntsmanleader / Wikimedia Commons · CC BY 4.0 Yūkō-datotsu (有効打突) is a valid scoring action in Kendo competition.”",
+        "Conteúdo: “Kata, corrective drills and ji-geiko may emphasise principles that are not scored, while Kendo Rules determine what receives ippon in a particular event.”"
+      ],
+      "summary": "Huntsmanleader / Wikimedia Commons · CC BY 4.0 Yūkō-datotsu (有効打突) is a valid scoring action in Kendo competition.",
+      "coletado_em": "2026-12-07T12:16:31",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_1f19e5fc3dcd": {
+      "title": "Zanshin After Striking",
+      "type": "web_article",
+      "url": "https://www.kendo-guide.com/q_a_zanshin_after_striking.html",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "zanshin, conteudo",
+      "key_rules": [
+        "Zanshin: “Zanshin After Striking Kendo-Guide.Com Your Complete Kendo Learning Resource Menu Start Here Learn Kendo Topics Books & Courses About Articles by Categories Systematic, step-by-step guidance for adult beginners and late-”",
+        "Zanshin: “Zanshin After Striking Probably many people have some difficulty to take zanshin after striking.”",
+        "Conteúdo: “Zanshin After Striking Kendo-Guide.Com Your Complete Kendo Learning Resource Menu Start Here Learn Kendo Topics Books & Courses About Articles by Categories Systematic, step-by-step guidance for adult beginners and late-”",
+        "Conteúdo: “I do not know the right way of the Zanshin, I wonder if you could give a better explanation about it explaining all the manners after striking kote men or do.”"
+      ],
+      "summary": "Zanshin After Striking Kendo-Guide.Com Your Complete Kendo Learning Resource Menu Start Here Learn Kendo Topics Books & Courses About Articles by Categories Systematic, step-by-step guidance for adult beginners and late-starters.",
+      "coletado_em": "2026-12-07T12:16:37",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_726a1bea2d23": {
+      "title": "Kendo Technique – Page 2 - kendoinfo.net",
+      "type": "web_article",
+      "url": "https://kendoinfo.wordpress.com/category/kendo-technique/page/2/",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "conteudo",
+      "key_rules": [
+        "Conteúdo: “Posts Comments Archive for the ‘Kendo Technique’ Category Kote-men-dou Posted in Kendo Technique , tagged Four sicknesses , Hikitsuke , kote-men , kote-men-dou , Kyo-ku-gi waku , Renzoku waza , Shikai on March 31, 2014| ”",
+        "Conteúdo: “To my mind there are only four techniques in kendo – men, dou, kote and tsuki.”"
+      ],
+      "summary": "Posts Comments Archive for the ‘Kendo Technique’ Category Kote-men-dou Posted in Kendo Technique , tagged Four sicknesses , Hikitsuke , kote-men , kote-men-dou , Kyo-ku-gi waku , Renzoku waza , Shikai on March 31, 2014| 1 Comment » Many years ago in the early days of British kendo, a friend told me ",
+      "coletado_em": "2026-12-07T12:33:10",
+      "origem": "coleta_internet",
+      "modo_extracao": "regras"
+    },
+    "web_96b1a068ec30": {
+      "title": "Waza - kendoinfo.net",
+      "type": "web_article",
+      "url": "https://kendoinfo.wordpress.com/tag/waza/",
+      "authority": "Blogs, fóruns e redes",
+      "focus": "tsubazeriai, zanshin, conteudo",
+      "key_rules": [
+        "Tsubazeriai: “If we look at the chances to strike dou, we can occasionally make a successful shikake dou attack, this could be as a debana or hikibana technique when your opponent starts to lift his arms to hit men , or as a hikiwaza ”",
+        "Zanshin: “One of the points that Sumi sensei makes, is that it is also perfectly acceptable to move through to your left (opponents right), to take zanshin for kaeshi dou.”",
+        "Zanshin: “Hit dou whilst you are in front of your opponent and then move diagonally for your zanshin, do not hit after you have moved.”",
+        "Conteúdo: “Posts Comments Posts Tagged ‘Waza’ Dou – collective hanshi wisdom! Posted in Kendo Technique , Waza , tagged Dou , Dou-uchi , Kaeshi-dou , Nuki-dou , oji-waza , Waza on July 11, 2011| 11 Comments » Many people, who can c”",
+        "Conteúdo: “This is not surprising, as whilst men and kote are obvious targets that only require you to raise and lower the shinai in a straight line; dou is harder to see and hit.”"
+      ],
+      "summary": "Posts Comments Posts Tagged ‘Waza’ Dou – collective hanshi wisdom! Posted in Kendo Technique , Waza , tagged Dou , Dou-uchi , Kaeshi-dou , Nuki-dou , oji-waza , Waza on July 11, 2011| 11 Comments » Many people, who can confidently hit men and kote, continue to have difficulty with dou.",
+      "coletado_em": "2026-12-07T12:33:11",
       "origem": "coleta_internet",
       "modo_extracao": "regras"
     }

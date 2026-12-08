@@ -49838,5 +49838,1155 @@
         "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
       ]
     }
+  },
+  {
+    "id": "train_curation_20261207T142433_1190",
+    "timestamp": "2026-12-07T14:24:33",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661862675_16",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1096,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9809,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T163715_1191",
+    "timestamp": "2026-12-07T16:37:15",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661946962_34",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1097,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.981,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164004_1192",
+    "timestamp": "2026-12-07T16:40:04",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661981304_41",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1098,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.981,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164408_1193",
+    "timestamp": "2026-12-07T16:44:08",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796662025615_52",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1099,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.981,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164601_1194",
+    "timestamp": "2026-12-07T16:46:01",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661922587_29",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1100,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9811,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164633_1195",
+    "timestamp": "2026-12-07T16:46:33",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661859146_15",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1101,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9811,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164710_1196",
+    "timestamp": "2026-12-07T16:47:10",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661887402_22",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1102,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9811,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164742_1197",
+    "timestamp": "2026-12-07T16:47:42",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661938573_32",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1103,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9812,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T164822_1198",
+    "timestamp": "2026-12-07T16:48:22",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796662039647_56",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1104,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9812,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T165526_1199",
+    "timestamp": "2026-12-07T16:55:26",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661903370_25",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1105,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9812,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T165558_1200",
+    "timestamp": "2026-12-07T16:55:58",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796662032676_54",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1106,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9813,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T165759_1201",
+    "timestamp": "2026-12-07T16:57:59",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661943321_33",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1107,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9813,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T165857_1202",
+    "timestamp": "2026-12-07T16:58:57",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661966569_39",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1108,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9813,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T165931_1203",
+    "timestamp": "2026-12-07T16:59:31",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661843592_11",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1109,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9814,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T170044_1204",
+    "timestamp": "2026-12-07T17:00:44",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661847414_12",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1110,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9814,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T170202_1205",
+    "timestamp": "2026-12-07T17:02:02",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661851203_13",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1111,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9814,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T170238_1206",
+    "timestamp": "2026-12-07T17:02:38",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661907194_26",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1112,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9814,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T170312_1207",
+    "timestamp": "2026-12-07T17:03:12",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661802023_0",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1113,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9815,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T174905_1208",
+    "timestamp": "2026-12-07T17:49:05",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661805719_1",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1114,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9815,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T175041_1209",
+    "timestamp": "2026-12-07T17:50:41",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661809357_2",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1115,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9815,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T175158_1210",
+    "timestamp": "2026-12-07T17:51:58",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661813399_3",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1116,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9816,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T175854_1211",
+    "timestamp": "2026-12-07T17:58:54",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661816619_4",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1117,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9816,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T175930_1212",
+    "timestamp": "2026-12-07T17:59:30",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661819913_5",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1118,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9816,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T180017_1213",
+    "timestamp": "2026-12-07T18:00:17",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661823714_6",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1119,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9817,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
+  },
+  {
+    "id": "train_curation_20261207T180146_1214",
+    "timestamp": "2026-12-07T18:01:46",
+    "reviewer_dan": 2,
+    "reviewer_dan_name": "2º Dan (Curadoria Ativa)",
+    "is_shinpan_decision": false,
+    "video_name": "data/videos/internet_RwQlIlpyRig.mp4",
+    "video_url": "",
+    "video_identifier": "curation:unc_1796661827451_7",
+    "profile_key": "normal",
+    "items_count": 1,
+    "curation_decision": "NO_STRIKE",
+    "optimization_summary": {
+      "status": "success",
+      "profile_key": "normal",
+      "fps_analyzed": 1120,
+      "tps_analyzed": 31,
+      "fns_analyzed": 0,
+      "optimization_method": "differential_evolution",
+      "f1_score": 0.0,
+      "accuracy": 0.9817,
+      "loss_reduction_pct": 0.0,
+      "validacao_por_video": {
+        "videos": [
+          "data/videos/internet_3mUlr8grsic.mp4",
+          "data/videos/internet_9_CpN07qgpk.mp4",
+          "data/videos/internet_cx9PvA0eg9A.mp4",
+          "data/videos/internet_irpZFwliB1w.mp4",
+          "data/videos/internet_kvvU8l9r0Rs.mp4",
+          "data/videos/internet_nNT_VAEgZ2k.mp4"
+        ],
+        "amostras": 292,
+        "perda_atual": 0.0262,
+        "perda_nova": 0.0262,
+        "f1_atual": 0.0,
+        "f1_novo": 0.0,
+        "aceito": true
+      },
+      "descartados_sem_notas": 106,
+      "changes": [
+        "Ponderação especializada por tipo de golpe (Men, Kote, Do, Tsuki) calibrada.",
+        "✅ Validação no Golden Benchmark aprovada (Acurácia: 100.0%, F1: 1.000).",
+        "106 feedback(s) sem as notas do golpe ignorado(s) (sem notas inventadas)."
+      ]
+    }
   }
 ]

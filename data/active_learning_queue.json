@@ -1,1 +1,2090 @@
-[]
+[
+  {
+    "id": "unc_1796661831253_8",
+    "timestamp": "2026-12-07T13:43:51.253444",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661827607_13_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 42.109,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 42.10873333333333,
+      "timestamp": "00:42.108",
+      "impact_frame": 1262,
+      "impact_point": {
+        "x": 0.277,
+        "y": 0.4483,
+        "raio": 0.0291,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661835426_9",
+    "timestamp": "2026-12-07T13:43:55.426027",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661831453_15_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 45.012,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 45.011633333333336,
+      "timestamp": "00:45.011",
+      "impact_frame": 1349,
+      "impact_point": {
+        "x": 0.6891,
+        "y": 0.4271,
+        "raio": 0.0465,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661839739_10",
+    "timestamp": "2026-12-07T13:43:59.739982",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661835474_16_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 47.014,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 47.01363333333333,
+      "timestamp": "00:47.013",
+      "impact_frame": 1409,
+      "impact_point": {
+        "x": 0.6687,
+        "y": 0.4257,
+        "raio": 0.0477,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661855165_14",
+    "timestamp": "2026-12-07T13:44:15.165741",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661851252_21_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 60.193,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 60.193466666666666,
+      "timestamp": "01:00.193",
+      "impact_frame": 1804,
+      "impact_point": {
+        "x": 0.3379,
+        "y": 0.4483,
+        "raio": 0.0421,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661869808_17",
+    "timestamp": "2026-12-07T13:44:29.808281",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661866431_25_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 64.631,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 64.63123333333334,
+      "timestamp": "01:04.631",
+      "impact_frame": 1937,
+      "impact_point": {
+        "x": 0.6746,
+        "y": 0.4344,
+        "raio": 0.0482,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661873118_18",
+    "timestamp": "2026-12-07T13:44:33.118129",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661869870_26_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 66.967,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 66.9669,
+      "timestamp": "01:06.966",
+      "impact_frame": 2007,
+      "impact_point": {
+        "x": 0.7398,
+        "y": 0.426,
+        "raio": 0.0254,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661876521_19",
+    "timestamp": "2026-12-07T13:44:36.521659",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661873169_27_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 68.468,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 68.4684,
+      "timestamp": "01:08.468",
+      "impact_frame": 2052,
+      "impact_point": {
+        "x": 0.3113,
+        "y": 0.45,
+        "raio": 0.0369,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661879826_20",
+    "timestamp": "2026-12-07T13:44:39.826913",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661876570_28_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 72.472,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 72.47240000000001,
+      "timestamp": "01:12.472",
+      "impact_frame": 2172,
+      "impact_point": {
+        "x": 0.4301,
+        "y": 0.4167,
+        "raio": 0.0381,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661883462_21",
+    "timestamp": "2026-12-07T13:44:43.462112",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661879882_29_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 73.674,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 73.67360000000001,
+      "timestamp": "01:13.673",
+      "impact_frame": 2208,
+      "impact_point": {
+        "x": 0.4746,
+        "y": 0.4194,
+        "raio": 0.0187,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661891429_23",
+    "timestamp": "2026-12-07T13:44:51.429219",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661887451_31_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 76.944,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 76.94353333333333,
+      "timestamp": "01:16.943",
+      "impact_frame": 2306,
+      "impact_point": {
+        "x": 0.2637,
+        "y": 0.5253,
+        "raio": 0.04,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661900002_24",
+    "timestamp": "2026-12-07T13:45:00.002588",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661895979_33_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 79.012,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 79.01226666666666,
+      "timestamp": "01:19.012",
+      "impact_frame": 2368,
+      "impact_point": {
+        "x": 0.7199,
+        "y": 0.4052,
+        "raio": 0.0489,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661914906_27",
+    "timestamp": "2026-12-07T13:45:14.906565",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661911074_39_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 97.898,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 97.8978,
+      "timestamp": "01:37.897",
+      "impact_frame": 2934,
+      "impact_point": {
+        "x": 0.4695,
+        "y": 0.4753,
+        "raio": 0.0433,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661918971_28",
+    "timestamp": "2026-12-07T13:45:18.971251",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661914999_41_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 101.969,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 101.96853333333334,
+      "timestamp": "01:41.968",
+      "impact_frame": 3056,
+      "impact_point": {
+        "x": 0.2852,
+        "y": 0.4208,
+        "raio": 0.0227,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661926512_30",
+    "timestamp": "2026-12-07T13:45:26.512603",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661922660_43_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 116.85,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 116.85006666666666,
+      "timestamp": "01:56.850",
+      "impact_frame": 3502,
+      "impact_point": {
+        "x": 0.6332,
+        "y": 0.5535,
+        "raio": 0.0458,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661930151_31",
+    "timestamp": "2026-12-07T13:45:30.151724",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661926587_44_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 119.586,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 119.58613333333334,
+      "timestamp": "01:59.586",
+      "impact_frame": 3584,
+      "impact_point": {
+        "x": 0.6664,
+        "y": 0.4444,
+        "raio": 0.0442,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661950923_35",
+    "timestamp": "2026-12-07T13:45:50.923671",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661947051_52_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 145.746,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 145.7456,
+      "timestamp": "02:25.745",
+      "impact_frame": 4368,
+      "impact_point": {
+        "x": 0.5371,
+        "y": 0.449,
+        "raio": 0.0458,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661954989_36",
+    "timestamp": "2026-12-07T13:45:54.989541",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661951131_57_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 155.956,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 155.9558,
+      "timestamp": "02:35.955",
+      "impact_frame": 4674,
+      "impact_point": {
+        "x": 0.4352,
+        "y": 0.4597,
+        "raio": 0.0455,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661959404_37",
+    "timestamp": "2026-12-07T13:45:59.404875",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661955041_58_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 157.157,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 157.157,
+      "timestamp": "02:37.157",
+      "impact_frame": 4710,
+      "impact_point": {
+        "x": 0.4547,
+        "y": 0.5153,
+        "raio": 0.045,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661963150_38",
+    "timestamp": "2026-12-07T13:46:03.150678",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661959478_59_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 159.493,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 159.49266666666668,
+      "timestamp": "02:39.492",
+      "impact_frame": 4780,
+      "impact_point": {
+        "x": 0.6652,
+        "y": 0.4135,
+        "raio": 0.0357,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661973899_40",
+    "timestamp": "2026-12-07T13:46:13.899304",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661970232_62_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 164.798,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 164.79796666666667,
+      "timestamp": "02:44.797",
+      "impact_frame": 4939,
+      "impact_point": {
+        "x": 0.593,
+        "y": 0.4618,
+        "raio": 0.0328,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661985501_42",
+    "timestamp": "2026-12-07T13:46:25.501586",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661981353_65_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 168.235,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 168.23473333333334,
+      "timestamp": "02:48.234",
+      "impact_frame": 5042,
+      "impact_point": {
+        "x": 0.1963,
+        "y": 0.4934,
+        "raio": 0.0265,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661989093_43",
+    "timestamp": "2026-12-07T13:46:29.093799",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661985562_66_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 170.704,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 170.70386666666667,
+      "timestamp": "02:50.703",
+      "impact_frame": 5116,
+      "impact_point": {
+        "x": 0.4273,
+        "y": 0.5094,
+        "raio": 0.0468,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661992824_44",
+    "timestamp": "2026-12-07T13:46:32.824188",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661989222_67_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 171.872,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 171.8717,
+      "timestamp": "02:51.871",
+      "impact_frame": 5151,
+      "impact_point": {
+        "x": 0.402,
+        "y": 0.4938,
+        "raio": 0.0446,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661996301_45",
+    "timestamp": "2026-12-07T13:46:36.301654",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661992970_70_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 179.046,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 179.04553333333334,
+      "timestamp": "02:59.045",
+      "impact_frame": 5366,
+      "impact_point": {
+        "x": 0.4242,
+        "y": 0.3903,
+        "raio": 0.0434,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796661999576_46",
+    "timestamp": "2026-12-07T13:46:39.576043",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796661996357_71_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 181.915,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 181.91506666666666,
+      "timestamp": "03:01.915",
+      "impact_frame": 5452,
+      "impact_point": {
+        "x": 0.4703,
+        "y": 0.459,
+        "raio": 0.044,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662006505_47",
+    "timestamp": "2026-12-07T13:46:46.505720",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662003098_73_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 184.985,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 184.9848,
+      "timestamp": "03:04.984",
+      "impact_frame": 5544,
+      "impact_point": {
+        "x": 0.2594,
+        "y": 0.474,
+        "raio": 0.0396,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662009927_48",
+    "timestamp": "2026-12-07T13:46:49.927442",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662006559_74_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 187.354,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 187.35383333333334,
+      "timestamp": "03:07.353",
+      "impact_frame": 5615,
+      "impact_point": {
+        "x": 0.3324,
+        "y": 0.45,
+        "raio": 0.0386,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662014317_49",
+    "timestamp": "2026-12-07T13:46:54.317898",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662009978_75_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 189.756,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 189.75623333333334,
+      "timestamp": "03:09.756",
+      "impact_frame": 5687,
+      "impact_point": {
+        "x": 0.3533,
+        "y": 0.4451,
+        "raio": 0.0369,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662018186_50",
+    "timestamp": "2026-12-07T13:46:58.186549",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662014369_76_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 191.625,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 191.62476666666666,
+      "timestamp": "03:11.624",
+      "impact_frame": 5743,
+      "impact_point": {
+        "x": 0.4465,
+        "y": 0.4083,
+        "raio": 0.0389,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662028934_53",
+    "timestamp": "2026-12-07T13:47:08.934776",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662025751_79_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 197.03,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 197.03016666666667,
+      "timestamp": "03:17.030",
+      "impact_frame": 5905,
+      "impact_point": {
+        "x": 0.4059,
+        "y": 0.4257,
+        "raio": 0.0393,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662036121_55",
+    "timestamp": "2026-12-07T13:47:16.121973",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662032734_81_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 204.037,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 204.03716666666668,
+      "timestamp": "03:24.037",
+      "impact_frame": 6115,
+      "impact_point": {
+        "x": 0.3084,
+        "y": 0.4736,
+        "raio": 0.04,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662043113_57",
+    "timestamp": "2026-12-07T13:47:23.113588",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662039700_83_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 213.28,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 213.27973333333333,
+      "timestamp": "03:33.279",
+      "impact_frame": 6392,
+      "impact_point": {
+        "x": 0.5246,
+        "y": 0.5333,
+        "raio": 0.0473,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662046907_58",
+    "timestamp": "2026-12-07T13:47:26.907561",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662043173_84_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 214.448,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 214.44756666666666,
+      "timestamp": "03:34.447",
+      "impact_frame": 6427,
+      "impact_point": {
+        "x": 0.5063,
+        "y": 0.5583,
+        "raio": 0.0458,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662055010_59",
+    "timestamp": "2026-12-07T13:47:35.010765",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662050751_86_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 216.283,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 90.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 216.28273333333334,
+      "timestamp": "03:36.282",
+      "impact_frame": 6482,
+      "impact_point": {
+        "x": 0.7129,
+        "y": 0.4688,
+        "raio": 0.0339,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662058574_60",
+    "timestamp": "2026-12-07T13:47:38.574940",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662055069_87_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.623,
+    "uncertainty_score": 0.754,
+    "prioridade": 0.5278,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (62%).",
+    "opcoes": {},
+    "kenshi": "AKA",
+    "tempo_golpe_s": 218.051,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "AKA",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "sub_scores": {
+        "target_impact": 0.0,
+        "fumikomi_sync": 100.0,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 40.0
+      },
+      "total_score": 62.3,
+      "timestamp_seconds": 218.05116666666666,
+      "timestamp": "03:38.051",
+      "impact_frame": 6535,
+      "impact_point": {
+        "x": 0.5715,
+        "y": 0.5531,
+        "raio": 0.0473,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "NO_POINT",
+      "recommended_p_ippon": 60.0,
+      "primary_deficiency": "TARGET_IMPACT",
+      "fik_rule_rationale": "O impacto ocorreu de raspão ou fora da zona regulamentar de pontuação (Datotsu-bui).",
+      "coaching_advice": "Ajuste o Maai (distância) inicial: evite desferir o golpe em Chikama onde o Shinai atinge a base em vez do Monouchi.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  },
+  {
+    "id": "unc_1796662022337_51",
+    "timestamp": "2026-12-07T13:47:02.337833",
+    "video_source": "data/videos/internet_RwQlIlpyRig.mp4",
+    "clip_path": "data/active_learning_clips/unc_strike_1796662018669_77_corte.mp4",
+    "strike_type": "KOTE",
+    "confidence": 0.634,
+    "uncertainty_score": 0.732,
+    "prioridade": 0.5124,
+    "tipo_duvida": "pontuacao",
+    "motivo": "Nota do golpe na faixa de incerteza (63%).",
+    "opcoes": {},
+    "kenshi": "SHIRO",
+    "tempo_golpe_s": 193.427,
+    "strike_data": {
+      "strike_type": "KOTE",
+      "is_valid": false,
+      "kenshi": "SHIRO",
+      "fps": 29.97002997002997,
+      "scores": {
+        "target_impact": 17.4,
+        "fumikomi_sync": 77.8,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "sub_scores": {
+        "target_impact": 17.4,
+        "fumikomi_sync": 77.8,
+        "posture": 100.0,
+        "zanshin": 100.0,
+        "hasuji": 75.0,
+        "seme": 65.0
+      },
+      "total_score": 63.4,
+      "timestamp_seconds": 193.42656666666667,
+      "timestamp": "03:13.426",
+      "impact_frame": 5797,
+      "impact_point": {
+        "x": 0.4484,
+        "y": 0.4135,
+        "raio": 0.0389,
+        "fonte": "alvo_no_oponente"
+      },
+      "clip_versao": 2
+    },
+    "profile_name": "normal",
+    "llm_triage": {
+      "verdict": "VALID_IPPON",
+      "recommended_p_ippon": 0.85,
+      "primary_deficiency": "HASUJI",
+      "fik_rule_rationale": "O ângulo do Shinai divergiu do fio de corte da lâmina (desvio de Hasuji). Segundo o Regulamento FIK (Artigo 12), o golpe deve atingir o Datotsu-bui com o Monouchi e fio correto.",
+      "coaching_advice": "Trabalhe Suburi focando no Tenouchi (aperto elástico com os dedos mínimo e anelar) para travar a lâmina em ângulo reto no momento do impacto.",
+      "engine": "FIK-Expert-Deterministic-Offline"
+    },
+    "status": "pending_curation"
+  }
+]

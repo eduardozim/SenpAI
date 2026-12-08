@@ -94,10 +94,10 @@
     },
     "platt_scaling": {
       "a": 1.0,
-      "b": -3.2697,
+      "b": -3.4208,
       "is_fitted": true
     },
-    "last_calibrated_at": "2026-12-03T19:38:28.289239+00:00"
+    "last_calibrated_at": "2026-12-07T21:01:58.193535+00:00"
   },
   "rigido": {
     "name": "Campeonato / Audit de Dan (Rígido)",
